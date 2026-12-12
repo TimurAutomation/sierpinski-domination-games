@@ -10,7 +10,6 @@ version: "1"
 license: Apache-2.0
 keywords:
   - "Sierpinski graph"
-  - "Sierpiński graph"
   - "domination game"
   - "total domination game"
   - "recursive strategy"
