@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Please cite the paper using preferred-citation; cite the supporting code separately if used."
+type: software
+title: "Improved Bounds for Domination Games on Sierpinski Graphs — supporting code"
+authors:
+  - family-names: Bakhodirkhodzhaev
+    given-names: Timur
+    orcid: https://orcid.org/0009-0009-0068-8582
+version: "1"
+license: Apache-2.0
+keywords:
+  - "Sierpinski graph"
+  - "Sierpiński graph"
+  - "domination game"
+  - "total domination game"
+  - "recursive strategy"
+  - "minimax"
+  - "graph theory"
+  - "combinatorial games"
+  - "graph domination"
+  - "recursive graphs"
+  - "game domination number"
+  - "game total domination number"
+  - "protected ports"
+  - "graph decomposition"
+  - "perfect matching"
+  - "computer-assisted proof"
+  - "exact bounds"
+  - "Python"
+  - "Rust"
+preferred-citation:
+  type: article
+  title: "Improved Bounds for Domination Games on Sierpinski Graphs"
+  authors:
+    - family-names: Bakhodirkhodzhaev
+      given-names: Timur
+      orcid: https://orcid.org/0009-0009-0068-8582
+  year: 2026
+  doi: 10.5281/zenodo.25116634
+  url: https://doi.org/10.5281/zenodo.25116634

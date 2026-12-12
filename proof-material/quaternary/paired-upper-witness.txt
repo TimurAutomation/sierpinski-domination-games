@@ -1,0 +1,266 @@
+nonprivate paired upper exact D=15 S=15 nodes=944164 p=4
+D H=ffffffffffffffff t=29 choose=4
+S H=ffffffffffffff1d t=28 gains=63
+S-action 0
+leaf H=ffffffffffffff11 S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 5
+leaf H=fffffffffffeff0d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 6
+leaf H=fffffffffffffd0d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 7
+leaf H=ffffffffffffdf0d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 2
+leaf H=fffffffffffffe14 S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 3
+leaf H=ffffffffffffef18 S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 9
+leaf H=fffffffffffff21d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 13
+leaf H=ffffffffffff2f1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 16
+leaf H=fffffffffff1ff1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 21
+leaf H=ffffffffff2fff1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 42
+leaf H=fffff4ffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 63
+leaf H=8fffffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 1
+leaf H=ffffffffffffff00 S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 8
+leaf H=fffffffffffff119 S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 10
+leaf H=fffffffefffff41d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 11
+leaf H=ffffffffffffb81d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 12
+leaf H=ffffffffffff1f15 S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 14
+leaf H=ffffffffffff471d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 15
+leaf H=fffeffffffff8f1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 17
+leaf H=ffffffffffe2ff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 18
+leaf H=fffffffffef4ff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 19
+leaf H=ffffffffeff8ff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 20
+leaf H=ffffffffff1dff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 22
+leaf H=fffffffffd4fff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 23
+leaf H=ffffffffdf8fff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 24
+leaf H=fffffffff1fbff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 25
+leaf H=fffffffff2bfff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 26
+leaf H=ffffffdff4ffff1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 27
+leaf H=ffffffffb8ffff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 28
+leaf H=ffffffff1ff7ff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 29
+leaf H=ffffffff2f7fff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 30
+leaf H=ffffffff47ffff1d S=false t=27 partition=0 starts=false,true caps=11,16
+S-action 31
+leaf H=ffdfffff8fffff1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 32
+leaf H=fffffff1fffffb1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 33
+leaf H=ffffffe2ffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 34
+leaf H=fffffef4ffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 35
+leaf H=ffffeff8ffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 36
+leaf H=ffffff1dffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 37
+leaf H=ffffff2ffbffff1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 38
+leaf H=fffffd4fffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 39
+leaf H=ffffdf8fffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 40
+leaf H=fffff1fbffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 41
+leaf H=fffff2bfffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 43
+leaf H=ffffb8ffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 44
+leaf H=ffff1ff7ffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 45
+leaf H=ffff2f7fffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 46
+leaf H=ffff47ffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 47
+leaf H=fbff8fffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 48
+leaf H=fff1ffffffff7f1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 49
+leaf H=ffe2ffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 50
+leaf H=fef4ffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 51
+leaf H=eff8ffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 52
+leaf H=ff1dffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 53
+leaf H=ff2fffff7fffff1d S=false t=27 partition=0 starts=false,true caps=12,15
+S-action 54
+leaf H=fd4fffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 55
+leaf H=df8fffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 56
+leaf H=f1fbffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 57
+leaf H=f2bfffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 58
+leaf H=f4ff7fffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 59
+leaf H=b8ffffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 60
+leaf H=1ff7ffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 61
+leaf H=2f7fffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+S-action 62
+leaf H=47ffffffffffff1d S=false t=27 partition=0 starts=false,true caps=13,14
+TD29 CERTIFIED prefix_nodes=65 leaves=63 pair_nodes=617452
+TS first representative=0
+D H=fffffffffffffff1 t=28 choose=16
+S H=fffffffffff1ffd1 t=27 gains=62
+S-action 1
+leaf H=fffffffffff1ffc0 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 2
+leaf H=fffffffffff1fed0 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 3
+leaf H=fffffffffff1efd0 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 4
+leaf H=fffffffffff1ff11 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 17
+leaf H=ffffffffffe0ffd1 S=false t=26 partition=1 starts=false,true caps=13,13
+S-action 18
+leaf H=fffffffffef0ffd1 S=false t=26 partition=1 starts=false,true caps=13,13
+S-action 19
+leaf H=ffffffffeff0ffd1 S=false t=26 partition=1 starts=false,true caps=13,13
+S-action 6
+leaf H=fffffffffff1fd41 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 7
+leaf H=fffffffffff1df81 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 8
+leaf H=fffffffffff1f1d1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 12
+leaf H=fffffffffff11fd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 20
+leaf H=ffffffffff11ffd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 21
+leaf H=ffffffffff21ffd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 24
+leaf H=fffffffff1f1ffd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 28
+leaf H=ffffffff1ff1ffd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 42
+leaf H=fffff4fffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 63
+leaf H=8ffffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 5
+leaf H=fffffffffff0ff01 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 9
+leaf H=fffffffffff1f291 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 10
+leaf H=fffffffefff1f4d1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 11
+leaf H=fffffffffff1b8d1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 13
+leaf H=fffffffffff12f51 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 14
+leaf H=fffffffffff147d1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 15
+leaf H=fffefffffff18fd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 22
+leaf H=fffffffffd41ffd1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 23
+leaf H=ffffffffdf81ffd1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 25
+leaf H=fffffffff2b1ffd1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 26
+leaf H=ffffffdff4f1ffd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 27
+leaf H=ffffffffb8f1ffd1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 29
+leaf H=ffffffff2f71ffd1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 30
+leaf H=ffffffff47f1ffd1 S=false t=26 partition=0 starts=false,true caps=10,16
+S-action 31
+leaf H=ffdfffff8ff1ffd1 S=false t=26 partition=0 starts=false,true caps=11,15
+S-action 32
+leaf H=fffffff1fff1fbd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 33
+leaf H=ffffffe2fff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 34
+leaf H=fffffef4fff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 35
+leaf H=ffffeff8fff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 36
+leaf H=ffffff1dfff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 37
+leaf H=ffffff2ffbf1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 38
+leaf H=fffffd4ffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 39
+leaf H=ffffdf8ffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 40
+leaf H=fffff1fbfff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 41
+leaf H=fffff2bffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 43
+leaf H=ffffb8fffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 44
+leaf H=ffff1ff7fff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 45
+leaf H=ffff2f7ffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 46
+leaf H=ffff47fffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 47
+leaf H=fbff8ffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 48
+leaf H=fff1fffffff17fd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 49
+leaf H=ffe2fffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 50
+leaf H=fef4fffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 51
+leaf H=eff8fffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 52
+leaf H=ff1dfffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 53
+leaf H=ff2fffff7ff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 54
+leaf H=fd4ffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 55
+leaf H=df8ffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 56
+leaf H=f1fbfffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 57
+leaf H=f2bffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 58
+leaf H=f4ff7ffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 59
+leaf H=b8fffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 60
+leaf H=1ff7fffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 61
+leaf H=2f7ffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+S-action 62
+leaf H=47fffffffff1ffd1 S=false t=26 partition=0 starts=false,true caps=12,14
+TS first representative=1
+leaf H=ffffffffffffffe2 S=false t=28 partition=0 starts=false,true caps=13,15
+TS first representative=4
+leaf H=ffffffffffffff1d S=false t=28 partition=0 starts=false,true caps=13,15
+TS first representative=5
+leaf H=fffffffffffeff2f S=false t=28 partition=0 starts=false,true caps=13,15
+TS first representative=6
+leaf H=fffffffffffffd4f S=false t=28 partition=0 starts=false,true caps=13,15
+TS29 CERTIFIED five first orbits prefix_nodes=68 leaves=66 pair_nodes=733555 total_seconds=4.852

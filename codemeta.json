@@ -1,0 +1,50 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Improved Bounds for Domination Games on Sierpinski Graphs — supporting code",
+  "description": "Exact finite computation and certificate reproduction for the accompanying mathematical article.",
+  "version": "1",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Timur",
+      "familyName": "Bakhodirkhodzhaev",
+      "@id": "https://orcid.org/0009-0009-0068-8582"
+    }
+  ],
+  "programmingLanguage": [
+    "Python",
+    "Rust"
+  ],
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Improved Bounds for Domination Games on Sierpinski Graphs",
+    "identifier": "10.5281/zenodo.25116634"
+  },
+  "softwareRequirements": [
+    "Python 3.10+",
+    "stable Rust (edition 2021)"
+  ],
+  "keywords": [
+    "Sierpinski graph",
+    "Sierpiński graph",
+    "domination game",
+    "total domination game",
+    "recursive strategy",
+    "minimax",
+    "graph theory",
+    "combinatorial games",
+    "graph domination",
+    "recursive graphs",
+    "game domination number",
+    "game total domination number",
+    "protected ports",
+    "graph decomposition",
+    "perfect matching",
+    "computer-assisted proof",
+    "exact bounds",
+    "Python",
+    "Rust"
+  ]
+}
