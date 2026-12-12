@@ -1,30 +1,50 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
-\usepackage[margin=25mm]{geometry}
+\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
+\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}
 \setlength{\emergencystretch}{3em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\linespread{1.02}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
 \title{Improved Bounds for Domination Games on Sierpinski Graphs}
-\author{Timur Bakhodirkhodzhaev\\\small\href{https://orcid.org/0009-0009-0068-8582}{ORCID: 0009-0009-0068-8582}}
-\date{\small\href{https://doi.org/10.5281/zenodo.25116634}{DOI: 10.5281/zenodo.25116634}}
+\author{Timur Bakhodirkhodzhaev}
+\date{}
 \hypersetup{pdftitle={Improved Bounds for Domination Games on Sierpinski Graphs},pdfauthor={Timur Bakhodirkhodzhaev}}
 \DeclareMathSizes{10.95}{10}{8}{8}
 \DeclareMathSizes{10}{10}{8}{8}
 \DeclareMathSizes{9}{10}{8}{8}
 \DeclareMathSizes{8}{10}{8}{8}
+\DeclareMathSizes{11}{11}{8}{8}
+\renewenvironment{abstract}{%
+\par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax
+\fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
+}{\par\smallskip\endgroup\smallskip}
 \begin{document}
-\maketitle
+\begin{center}
+\vspace*{-3mm}
+{\fontsize{21}{25}\selectfont\bfseries Improved Bounds for Domination Games\\on Sierpinski Graphs\par}
+\vspace{2mm}
+{\normalsize Timur Bakhodirkhodzhaev\par}
+\vspace{1mm}
+{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
+\vspace{1mm}
+{\small\href{https://doi.org/10.5281/zenodo.25116634}{\underline{DOI}}\par}
+\end{center}
+\vspace{1mm}
 \begin{abstract}
 We study ordinary and total domination games, with either starting player, on the standard Sierpinski word graphs \(S_p^n\). For all \(p\ge3\), the four level-two values are respectively \(2p-2,2p-2,2p-1,2p-1\). On the entire range \(p\ge3,n\ge3\) we improve the known lower bounds for both ordinary and both total games. The proof uses useful intermodule transfers, their chronological order, and arrival-robust strategies combined with a recursive matching. A movable reserve gives a common total-game upper bound. We also give exact level-three values for the ternary games and the quaternary ordinary games and stronger bounds obtained from finite boundary games. The all-parameter exact values remain open.
 \end{abstract}
-\begin{quote}
-\small
-\noindent\textbf{Keywords:} Sierpinski graph, domination game, total domination game, recursive strategy, minimax.\\
-\textbf{MSC2020:} 05C69, 05C57.
-\end{quote}
+\begingroup\let\footnotesize\small\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} Sierpinski graph, domination game, total domination game, recursive strategy, minimax.\par
+\textbf{MSC2020:} 05C69, 05C57.}\endgroup
 
 \section{Definitions and statements}
 Let \([p]=\{0,\ldots,p-1\}\). The vertices of \(S_p^n\) are the words in \([p]^n\). Two distinct words \(x,y\) are adjacent if, at their first differing coordinate \(h\), all later coordinates of \(x\) equal \(y_h\) and all later coordinates of \(y\) equal \(x_h\). In particular the bottom cliques \(K_p\) are indexed by prefixes of length \(n-1\). A vertex has at most one neighbor outside its bottom clique.
