@@ -10,7 +10,7 @@ We study ordinary and total domination games, with either starting player, on th
 
 For $S_p^n$, words in $\{0,\ldots,p-1\}^n$ are adjacent at their first differing coordinate when the subsequent coordinates exchange the differing symbols. Dominator minimizes and Staller maximizes the number of legal moves. Write $g_D,g_S$ for ordinary (closed-neighborhood) game values and $t_D,t_S$ for total (open-neighborhood) game values, with the subscript identifying the starting player. Put $B=p^{n-2}$ and $C=p^{n-3}$ where used.
 
-### Theorem 1 — Exact level-two values
+#### Theorem 1 — Exact level-two values
 
 For every $p\ge3$,
 
@@ -25,9 +25,13 @@ For every $p\ge3,n\ge2$, both total values are at most $2p^{n-1}-1$.
 
 [Statement](Article.en.pdf#page=1) · [Ordinary argument](Article.en.pdf#page=2) · [Total argument](Article.en.pdf#page=9).
 
-## Ordinary domination game
+## Main results
 
-### Theorem 2 — General ordinary-game bounds
+### 1. Ordinary domination game values on Sierpinski graphs
+
+The exact level-two ordinary values follow from [Theorem 1 in the article](Article.en.pdf#page=1).
+
+#### Theorem 2 — General ordinary-game bounds
 
 For $p\ge3,n\ge3$, put $B=p^{n-2}$ and $C=p^{n-3}$. Both ordinary values satisfy
 
@@ -39,7 +43,7 @@ $$
 
 [Statement and proof](Article.en.pdf#page=2).
 
-### Theorem 4 — Stronger ordinary bounds on infinite families
+#### Theorem 4 — Stronger ordinary bounds on infinite families
 
 For both ordinary starting players, if $p\ge5,\ n\ge4$, the lower bound is
 $(2p-3)p^{n-2}+p^{n-3}$.
@@ -47,7 +51,7 @@ For $p=3,\ n\ge4$, the lower bound is $32\cdot3^{n-4}+1$.
 
 [Statement and proof](Article.en.pdf#page=4).
 
-### Theorem 5 — Sharper ordinary bounds at level three
+#### Theorem 5 — Sharper ordinary bounds at level three
 
 For every $p\ge5$, with $m=2p-3$,
 
@@ -61,9 +65,11 @@ For $p\ge6$ the D-start lower bound improves to $mp+3$. For either start the upp
 
 [Statement and proof](Article.en.pdf#page=5).
 
-## Total domination game
+### 2. Total domination game values on Sierpinski graphs
 
-### Theorem 6 — General total-game bounds
+The shared level-two result is [Theorem 1 in the article](Article.en.pdf#page=1).
+
+#### Theorem 6 — General total-game bounds
 
 For $p\ge4,n\ge3$, both total values satisfy
 
@@ -77,7 +83,7 @@ For $p=3,n=3$ both total values are 15, and for $p=3,n\ge4$, both are at least $
 
 [Statement and proof](Article.en.pdf#page=9) · [Supporting lemmas](Article.en.pdf#page=10).
 
-### Theorem 10 — Protected-port composition bound
+#### Theorem 10 — Protected-port composition bound
 
 A protected-port capacity $g$ is available for $g=2$ for all $p\ge4$, and for $g=p-2$ at $p=5,6,7$ (Lemma 9). For $U\subseteq V(F)$, define $W_g(\varnothing)=0$ and
 
@@ -96,7 +102,7 @@ $$
 
 [Statement and proof](Article.en.pdf#page=13).
 
-### Theorem 11 — Contextual total-game upper bounds
+#### Theorem 11 — Contextual total-game upper bounds
 
 For $p=4,n\ge4$, $t_D,t_S\le30C$, where $C=4^{n-3}$. For $p=4,n=3$ both total values belong to $[28,29]$. For $p=5,n\ge3$, both total values are at most $(39B-3)/4$.
 
@@ -117,6 +123,8 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 - P. Dorbec, G. Košmrlj and G. Renault, The domination game played on unions of graphs, Discrete Math. 338 (2015), 71–79. [DOI](https://doi.org/10.1016/j.disc.2014.08.024)
 - P. Dorbec, M. A. Henning, S. Klavžar and G. Košmrlj, Cutting lemma and union lemma for the domination game, Discrete Math. 342 (2019), 1213–1222. arXiv:1802.07713. [DOI](https://doi.org/10.1016/j.disc.2019.01.007)
 - U. Larsson, R. J. Nowakowski, J. P. Neto and C. P. Santos, Guaranteed scoring games, Electron. J. Combin. 23 (2016), P3.27. arXiv:1505.07905. [DOI](https://doi.org/10.37236/5417)
+
+**Keywords:** Sierpinski graph, domination game, total domination game, recursive strategy, minimax.
 
 ## Files
 
