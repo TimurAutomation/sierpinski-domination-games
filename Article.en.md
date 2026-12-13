@@ -150,7 +150,7 @@ The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25152203) cont
 
 ## Citation and rights
 
-See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. No new computation or formal acceptance is claimed.
+See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one.
 
 The article and original scientific material are CC BY 4.0; original supporting code is Apache-2.0, to the extent rights are held. See [LICENSING.md](LICENSING.md) and the full license texts in the proof archive.
 
