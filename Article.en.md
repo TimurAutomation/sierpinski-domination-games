@@ -116,13 +116,13 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 
 ## References
 
-- Dravec, Johnston and Klavzar, Domination game and total domination game played on Sierpinski graphs, Bull. Aust. Math. Soc., 2026. arXiv:2608.21225. [DOI](https://doi.org/10.1017/S0004972726102159)
+- Dravec, Johnston and Klavzar, Domination game and total domination game played on Sierpinski graphs, Bull. Aust. Math. Soc., 2026. [arXiv](https://arxiv.org/abs/2608.21225). [DOI](https://doi.org/10.1017/S0004972726102159)
 - B. Brešar, S. Klavžar and D. F. Rall, Domination game and an imagination strategy, SIAM J. Discrete Math. 24 (2010), 979–991. [DOI](https://doi.org/10.1137/100786800)
 - M. A. Henning, S. Klavžar and D. F. Rall, Total version of the domination game, Graphs Combin. 31 (2015), 1453–1462. [DOI](https://doi.org/10.1007/s00373-014-1470-9)
 - W. B. Kinnersley, D. B. West and R. Zamani, Extremal problems for game domination number, SIAM J. Discrete Math. 27 (2013), 2090–2107. [DOI](https://doi.org/10.1137/120884742)
 - P. Dorbec, G. Košmrlj and G. Renault, The domination game played on unions of graphs, Discrete Math. 338 (2015), 71–79. [DOI](https://doi.org/10.1016/j.disc.2014.08.024)
-- P. Dorbec, M. A. Henning, S. Klavžar and G. Košmrlj, Cutting lemma and union lemma for the domination game, Discrete Math. 342 (2019), 1213–1222. arXiv:1802.07713. [DOI](https://doi.org/10.1016/j.disc.2019.01.007)
-- U. Larsson, R. J. Nowakowski, J. P. Neto and C. P. Santos, Guaranteed scoring games, Electron. J. Combin. 23 (2016), P3.27. arXiv:1505.07905. [DOI](https://doi.org/10.37236/5417)
+- P. Dorbec, M. A. Henning, S. Klavžar and G. Košmrlj, Cutting lemma and union lemma for the domination game, Discrete Math. 342 (2019), 1213–1222. [arXiv](https://arxiv.org/abs/1802.07713). [DOI](https://doi.org/10.1016/j.disc.2019.01.007)
+- U. Larsson, R. J. Nowakowski, J. P. Neto and C. P. Santos, Guaranteed scoring games, Electron. J. Combin. 23 (2016), P3.27. [arXiv](https://arxiv.org/abs/1505.07905). [DOI](https://doi.org/10.37236/5417)
 
 **Keywords:** Sierpinski graph, domination game, total domination game, recursive strategy, minimax.
 
