@@ -8,6 +8,11 @@ We study ordinary and total domination games, with either starting player, on th
 
 This work was carried out with substantial assistance from GPT-6.2.
 
-The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. No new computation or formal acceptance is claimed.
+The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one.
 
 The [first edition](https://doi.org/10.5281/zenodo.25116634) remains available unchanged. The companion Proof-Material.zip is available with the article at [Zenodo](https://doi.org/10.5281/zenodo.25152203).
+
+
+[Read the article (PDF)](reading-edition/Article.en.pdf) · [LaTeX source](reading-edition/Article.en.tex) · [Archived version DOI](https://doi.org/10.5281/zenodo.25152203)
+
+Editorial reading copy: the mathematical text, references and evidence are unchanged; the DOI identifies the original archived files.
