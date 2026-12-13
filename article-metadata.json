@@ -1,0 +1,57 @@
+{
+  "unified": {
+    "title": "Improved Bounds for Domination Games on Sierpinski Graphs",
+    "version": "1.0.1",
+    "doi": "10.5281/zenodo.25152203",
+    "authors": [
+      {
+        "name": "Timur Bakhodirkhodzhaev",
+        "orcid": "0009-0009-0068-8582"
+      }
+    ],
+    "language": "en",
+    "abstract": "We study ordinary and total domination games, with either starting player, on the standard Sierpinski word graphs S_p^n. For all p≥3, the four level-two values are respectively 2p−2,2p−2,2p−1,2p−1. On the entire range p≥3,n≥3 we improve the known lower bounds for both ordinary and both total games. The proof uses useful intermodule transfers, their chronological order, and arrival-robust strategies combined with a recursive matching. A movable reserve gives a common total-game upper bound. We also give exact level-three values for the ternary games and the quaternary ordinary games and stronger bounds obtained from finite boundary games. The all-parameter exact values remain open.",
+    "keywords": [
+      "Sierpinski graph",
+      "domination game",
+      "total domination game",
+      "recursive strategy",
+      "minimax"
+    ],
+    "msc": [
+      "05C69",
+      "05C57"
+    ],
+    "msc2020": [
+      "05C69",
+      "05C57"
+    ],
+    "rights": {
+      "article": "CC-BY-4.0",
+      "original_software": "Apache-2.0"
+    },
+    "first_publication_date": "2026-12-12",
+    "revision_date": "2026-12-13",
+    "manuscript_revision_date": "2026-12-13",
+    "localized_metadata": {
+      "en": {
+        "title": "Improved Bounds for Domination Games on Sierpinski Graphs",
+        "abstract": "We study ordinary and total domination games, with either starting player, on the standard Sierpinski word graphs S_p^n. For all p≥3, the four level-two values are respectively 2p−2,2p−2,2p−1,2p−1. On the entire range p≥3,n≥3 we improve the known lower bounds for both ordinary and both total games. The proof uses useful intermodule transfers, their chronological order, and arrival-robust strategies combined with a recursive matching. A movable reserve gives a common total-game upper bound. We also give exact level-three values for the ternary games and the quaternary ordinary games and stronger bounds obtained from finite boundary games. The all-parameter exact values remain open.",
+        "keywords": [
+          "Sierpinski graph",
+          "domination game",
+          "total domination game",
+          "recursive strategy",
+          "minimax"
+        ]
+      }
+    },
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/sierpinski-domination-games/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/sierpinski-domination-games/Article.en.pdf"
+      }
+    },
+    "pages": 21
+  }
+}

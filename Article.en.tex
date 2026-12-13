@@ -17,7 +17,7 @@
 \raggedbottom
 \title{Improved Bounds for Domination Games on Sierpinski Graphs}
 \author{Timur Bakhodirkhodzhaev}
-\date{}
+\date{13 December 2026}
 \hypersetup{pdftitle={Improved Bounds for Domination Games on Sierpinski Graphs},pdfauthor={Timur Bakhodirkhodzhaev}}
 \DeclareMathSizes{10.95}{10}{8}{8}
 \DeclareMathSizes{10}{10}{8}{8}
@@ -35,9 +35,7 @@
 \vspace{2mm}
 {\normalsize Timur Bakhodirkhodzhaev\par}
 \vspace{1mm}
-{\normalsize\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\par}
-\vspace{1mm}
-{\small\href{https://doi.org/10.5281/zenodo.25116634}{\underline{DOI}}\par}
+{\small\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\quad 13 December 2026\quad\href{https://doi.org/10.5281/zenodo.25152203}{\underline{DOI}}\par}
 \end{center}
 \vspace{1mm}
 \begin{abstract}
@@ -46,12 +44,15 @@ We study ordinary and total domination games, with either starting player, on th
 \begingroup\let\footnotesize\small\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} Sierpinski graph, domination game, total domination game, recursive strategy, minimax.\par
 \textbf{MSC2020:} 05C69, 05C57.}\endgroup
 
-\section{Definitions and statements}
+\section{Common definitions and level-two result}
+
 Let \([p]=\{0,\ldots,p-1\}\). The vertices of \(S_p^n\) are the words in \([p]^n\). Two distinct words \(x,y\) are adjacent if, at their first differing coordinate \(h\), all later coordinates of \(x\) equal \(y_h\) and all later coordinates of \(y\) equal \(x_h\). In particular, the bottom cliques \(K_p\) are indexed by prefixes of length \(n-1\). A vertex has at most one neighbor outside its bottom clique.
 
-For a fixed family of closed (ordinary game) or open (total game) neighborhood masks, a move selects a vertex whose mask contains at least one currently undominated vertex. The players alternate real legal moves; Dominator (D) minimizes the total number, Staller (S) maximizes it. The game ends when all vertices are dominated. Write \(g_D,g_S,t_D,t_S\) for the corresponding four start-specific values. The continuation principle states that predomination cannot increase either value. This follows by the minimizing player simulating a larger remaining-hole set in a smaller one: if a planned move has no remaining gain, any legal move suffices, and every legal smaller-state Staller move is also legal in the imagined larger state. The same simulation applies to the auxiliary game allowing free D passes, replacing an illegal projected D move by a pass.
+For a fixed family of closed (ordinary game \cite{ordinarygame}) or open (total game \cite{totalgame}) neighborhood masks, a move selects a vertex whose mask contains at least one currently undominated vertex. The players alternate real legal moves; Dominator (D) minimizes the total number, Staller (S) maximizes it. The game ends when all vertices are dominated. Write \(g_D,g_S,t_D,t_S\) for the corresponding four start-specific values. The continuation principle \cite{kinnersley,totalgame} states that predomination cannot increase either value. This follows by the minimizing player simulating a larger remaining-hole set in a smaller one: if a planned move has no remaining gain, any legal move suffices, and every legal smaller-state Staller move is also legal in the imagined larger state. The same simulation applies to the auxiliary game allowing free D passes, replacing an illegal projected D move by a pass.
 
 Dravec, Johnston and Klavzar \cite{baseline} give, with \(B=p^{n-2}\), the ordinary interval \([(2p-3)B,(2p-2)B]\) and the total lower bound \((2p-2)B\) for both starts when \(p\ge3,n\ge2\). Their total D-start upper is \(2p^{n-1}-1\) for even \(p\), \(2p^{n-1}+1\) for odd \(p\); the continuation principle gives corresponding S-start bounds larger by one. We compare to those specific bounds, rather than asserting exhaustive priority.
+
+For the common notation below put \(C=p^{n-3}\) when \(n\ge3\).
 
 \begin{theorem}\label{thm:base}
 For every \(p\ge3\),
@@ -61,6 +62,13 @@ t_D(S_p^2)=t_S(S_p^2)=2p-1.
 \]
 For every \(p\ge3,n\ge2\), both total values are at most \(2p^{n-1}-1\).
 \end{theorem}
+
+Write row \(i\) of \(S_p^2\) as \(\{ij:j\in[p]\}\). Rows are cliques; the interrow edges are \(ij--ji\) for \(i\ne j\). The diagonal \(ii\) has no interrow edge. A row is opened when any vertex in it has been selected.
+
+\section{Ordinary domination game}
+
+We ask for both start-specific values of the ordinary game, for every alphabet size and level. The exact level-two answer is \(g_D=g_S=2p-2\) by Theorem~\ref{thm:base}. At level three the pairs \((g_D,g_S)\) are \((12,11)\) for \(p=3\) and \((24,23)\) for \(p=4\). For \(p=3,n=4\) both values lie in \([33,34]\). The general interval is given next. The stronger lower bounds and special-family upper bounds below address the same question. Exact finite values and their boundary lifts use the shared computations in Section~\ref{sec:finite}; the contextual comparisons used for upper bounds are proved in Section~\ref{sec:contextual}.
+
 \begin{theorem}\label{thm:ordinary}
 For \(p\ge3,n\ge3\), put \(B=p^{n-2}\) and \(C=p^{n-3}\). Both ordinary values satisfy
 \[
@@ -68,36 +76,14 @@ For \(p\ge3,n\ge3\), put \(B=p^{n-2}\) and \(C=p^{n-3}\). Both ordinary values s
  \ \le\ g_D,g_S\ \le\ (2p-2)B.
 \]
 \end{theorem}
-\begin{theorem}\label{thm:total}
-For \(p\ge4,n\ge3\), both total values satisfy
-\[
- \frac{(4p-3)B+p}{2}\ \le\ t_D,t_S\ \le\ 2pB-1.
-\]
-For \(p=3,n=3\) both total values are 15, and for \(p=3,n\ge4\), both are at least \(14\cdot3^{n-3}\).
-\end{theorem}
-Every lower bound in these theorems strictly improves the corresponding cited lower bound on its entire domain. Further finite and infinite subfamilies are developed below; no interval of positive width is asserted to be an exact value.
-
-\section{Level two and a universal total upper bound}
-Write row \(i\) of \(S_p^2\) as \(\{ij:j\in[p]\}\). Rows are cliques; the interrow edges are \(ij--ji\) for \(i\ne j\). The diagonal \(ii\) has no interrow edge. A row is opened when any vertex in it has been selected.
 
 \paragraph{Ordinary upper and lower.}
 For a D-start choose a sink row \(r\); on successive D turns select \(ir\) for \(i\ne r\), unless the intended mask is already covered, in which case, make any legal move. After \(p-1\) D turns all rows other than \(r\) and all offdiagonals of \(r\) are covered. At most \(rr\) remains, so the next S turn finishes. For S-start take \(r\) to be the first selected row; the same \(p-1\) planned D moves complete all other rows.
 
 For a lower bound, a D opening with at least two rows still unopened can be answered in that fresh row by selecting a port toward an unopened row not hit by D's move. The reciprocal port is undominated, so this is legal. Thus, in the first \(p-2\) D/S pairs no more than one new row opens per pair, and at least two unopened private diagonals need two more moves. For S-start begin at \(00\), use the same fresh-row replies, and otherwise prefer an opened-row move. If forced to open a row when \(k\) rows are opened and \(l=p-k\ge2\) unopened, all \(kl\) ports from opened to unopened rows have already been selected. In addition, the initial diagonal was selected. At least \(l\) more moves are needed to open the remaining rows, giving \((k+1)l+1\ge2p-1\). Otherwise, after \(p-2\) D turns and their replies, if any D turn did not open a row at least one unopened diagonal remains. If all those D turns opened rows, on the last S reply select \(0j\) toward the sole unopened row \(j\), which is legal since \(j0\) is still a hole. At least one further move is needed. A forced opening of the last row cannot occur earlier in the wasted-D case, by the number of opened rows. This proves both ordinary lower bounds.
 
-\paragraph{Total lower.}
-The first selection in a row leaves at most its own vertex undominated. A fresh D row can receive a legal same-row reply whenever another row is unopened: if its selected vertex is undominated select a different row vertex; otherwise select the unused port toward an unopened row (the first selected vertex could not have been that port and already dominated). Thus, for D-start after the first \(p-2\) pairs at least two rows are unopened. The next D move cannot cover both private diagonals. If only one row \(j\) remains unopened after that D move in row \(i\), there are two cases. If \(i\) has a hole \(u\), select an offdiagonal vertex of \(j\) not adjacent to \(u\); there are \(p-1\ge2\) choices and at most one is adjacent to \(u\). This covers \(jj\) but leaves \(u\). If \(i\) is fully dominated, its first move was not \(ij\), so \(ji\) is undominated. Select \(jj\), leaving \(jj\) itself undominated. If two rows are still unopened, one S move cannot cover their two private diagonals. Hence, play lasts at least \(2p-1\) moves.
+\paragraph{Ordered transfers and the general lower bound.}
 
-For S-start first select \(00\), which remains undominated. Use fresh-row replies and otherwise prefer opened-row moves. A forced new opening with at least two unopened rows already costs at least \((k+1)l+1\ge2p-1\) by the preceding port count. Otherwise, after \(p-2\) D/S pairs, either a wasted D opening leaves two unopened private diagonals, or the initial row has only the selection \(00\) and the final unopened row has its private diagonal undominated. Both situations require two more moves after the \(2p-3\) moves already made.
-
-\paragraph{Total upper at every level.}
-Partition into \(K=p^{n-1}\) bottom cliques. Call a clique white, partial, or complete according as zero, some, or all vertices are dominated. Selecting an already dominated vertex in a partial clique completes it by a legal move. Two adjacent white cliques joined at \(a,b\) can be completed in two D turns by choosing \(a\), then \(b\); the second selection is unnecessary if its entire mask has already been covered. A single white clique can be completed in at most two D turns by opening it and then selecting an already dominated vertex. If an intervening S move makes a planned completion redundant, omit it and make a fresh legal move on that D turn.
-
-For D-start, at stable points between such batches let \(d\) count D moves and \(c\) complete cliques. Maintain \(c\ge d\). Prefer a partial clique, then a linked white pair. Only if neither is available use the single-white batch. In that case the immediately preceding S move must have completed a clique, since all remaining incomplete cliques are white; or a redundant planned reply has just saved a D turn. Hence, at the start of the single-white batch \(c\ge d+1\). The extra turn is paid for, and the invariant is preserved. The first turn of a pair starts with at least two incomplete cliques, and the first turn of a single-white batch starts with the surplus and at least one incomplete clique, so neither creates a pending batch beyond the \(K\)-th D move. At that move all cliques are complete. This gives at most \(2K-1\) total moves.
-
-For S-start mark the clique of the initial S selection as a reserve; it has at most one hole. Count only complete nonreserved cliques in \(c\), and maintain \(c\ge d\) as before. Use partial-clique and linked-white-pair moves outside the reserve. If only isolated white nonreserved cliques remain and the reserve is complete, open a white clique and make it the new reserve, counting the old reserve as a newly complete nonreserved clique. If the reserve is incomplete, a single-white batch is paid by a surplus \(c\ge d+1\): the preceding S move could not have filled the still present reserve hole, and either completed a nonreserved clique or saved a planned reply. This case cannot occur on the first D turn: the other \(p-1\) cliques of the initial two-level module are either all white with a link, or at least one is partial. If all nonreserved cliques are complete and the reserve is still incomplete on a D turn, the same surplus gives \(d\le K-2\), so finish within \(K-1\) D moves. As in the D-start case, no batch remains pending after D's \((K-1)\)-st move: a pair requires two incomplete nonreserved cliques at its start and a single-white batch requires surplus. At that point all nonreserved cliques are complete, and S's next legal move, if needed, covers the sole reserve hole. This gives at most \(1+2(K-1)=2K-1\). Together the arguments prove Theorem~\ref{thm:base}.
-
-\section{Ordinary lower bounds by ordered transfers}
 Partition into \(B=p^{n-2}\) induced modules \(S_p^2\), with quotient \(S_p^{n-2}\). The intermodule endpoints are distinct diagonal ports. Partition the quotient in turn into its \(C=B/p\) bottom \(K_p\)'s, called parent groups. Each module has at most one cross-parent port.
 
 We use a local ordinary game allowing arbitrary useful arrivals (external domination of diagonal ports), and zero-cost D passes, but requiring real internally legal S moves. Let \(m=2p-3\). A useful send is the external effect of a selected diagonal that newly dominates its reciprocal endpoint. An initial S entry is a diagonal with useless outgoing effect. At each fresh D opening with at least two unopened rows, S replies in that row towards an unopened row not already hit by D. On the first prescribed diagonal-opening reply prefer an unopened unmarked target in the same parent group, then an unmarked target elsewhere, then any available target. Later such replies choose a different target from the preceding prescribed diagonal reply. On all other S turns prefer any internally legal opened-row move.
@@ -125,86 +111,9 @@ Every other group contains an expensive module, multi-arrival cheap module, or a
 \]
 This proves the integral lower in Theorem~\ref{thm:ordinary}; its upper is the cited bound.
 
-\section{Total lower bounds via linked pairs}
-The following local argument uses open masks; the ordinary arrival rule cannot simply be substituted.
+\pagebreak
+\paragraph{Stronger bounds on infinite families.}
 
-\begin{lemma}\label{lem:pair}
-Let \(p\ge4\). In \(S_p^2\) predominate all diagonals except \(00\), and allow one adversarial arrival at \(00\) at any time, including before the first move. Allow free D passes, count real internal moves, and require S to make a real internally legal move. Staller guarantees at least \(2p-1\) moves for D-first (first actual move by D), and at least \(2p-2\) for S-first, improved to \(2p-1\) if no arrival occurs before completion.
-\end{lemma}
-\begin{proof}
-Two unopened rows leave their two cross ports undominated. If a terminal history has exactly one unopened row \(j\), each opened \(i\) must have selected \(ij\), and must have another selection in its row to cover \(ij\) itself (its reciprocal port is unselected). Thus, there are at least \(2(p-1)\) moves, or \(2p-1\) if a row has three selections. If no opened-row legal move remains with \(k\) opened, \(l\ge2\) unopened, all \(kl\) ports into those rows were selected. If a diagonal was selected as well, any continuation needs at least \(l\) further moves if all rows open, or \(2(l-1)\) if one is left unopened. The resulting bounds \((k+1)l+1,(k+2)l-1\) are at least \(2p-1\). When \(l=1\), the \(2(p-1)\) count and any triple already suffice. These port counts are unaffected by an arrival at \(00\).
-
-For a fresh D opening in row \(i\), reply with \(ii\) if legal; otherwise the selected vertex was already dominated and could not have been a port to an unopened row. Use a port towards an unopened row. At most one port toward remaining unopened rows is used by this pair; with at least two such rows another legal selection in the pair row exists. At the initial D-first pair a diagonal is selected: an offdiagonal first selection is itself undominated and \(ii\) is legal. After the next D turn at least \(p-2\ge2\) rows are unopened; make a third selection in the first row if D has not done so. Thereafter, use opened-row moves while possible. Any forced opening with two unopened rows already pays the target by the preceding count; a forced final opening with a triple also pays it. Otherwise, only D opens rows. With at most \(2p-2\) real moves D has at most \(p-1\) real turns even with passes, and at most \(p-1\) rows open, contradicting terminality with the triple.
-
-For S-first choose \(00\). Reply in each fresh D row while at least two rows remain unopened, without revisiting row zero. If the first \(p-2\) D turns all open new rows, let \(i\) be the last opened and \(j\) the last unopened row. Vertex \(j0\) is still undominated. If \(ji\) is a hole select \(ji\), leaving it a hole; otherwise D had selected \(ij\) in row \(i\), so choose \(jj\), leaving \(ij\) undominated. Either selection covers \(j0\) and leaves a non-diagonal hole after \(2p-3\) internal moves. It needs a further real move. In the absence of arrival, \(00\) is also a hole and its open neighborhood is disjoint from that of the other indicated hole, so two further moves are needed.
-
-If D passes or plays a nonopening move before this special reply, switch to a triple strategy. A nonopening D move in a paired row already makes a triple; in row zero S can use an unused outgoing port. With a pass and a paired row, use a third selection there; with only row zero started, play a port there, then obtain a triple after the next D turn if necessary. At least two rows remain unopened in these cases. Subsequently, use opened-row moves as above. With at most \(2p-2\) real moves, a wasted real D turn removes at least one potential opening, or an early D pass forces at most \(p-2\) real D moves. Counting the first S opening there are at most \(p-1\) opened rows. Again the triple contradicts completion. This proves both S-first assertions.
-\end{proof}
-
-For two modules joined by one true external edge at their distinguished diagonals, predominate all other extreme ports. Project useful cross effects as arrivals, and use the local strategy of Lemma~\ref{lem:pair} in both modules. After a D action reply in its own unfinished module if possible; otherwise use a started unfinished one before a new one. Insert free D passes to account for consecutive local S turns and omit internally ineffective D actions from the local count. If at least one module starts with D it costs at least \(2p-1\) and the other at least \(2p-2\). If both start with S the first module completes before the second starts, hence without arrival; the same sum applies. Thus, the true pair with retained edge costs at least \(4p-3\) real moves in either local start, also with free D passes. A private singleton whose distinguished port has no exterior edge costs at least \(2p-1\).
-
-\begin{lemma}[Recursive matching]\label{lem:matching}
-Deleting any subset of the \(p\) extreme words of \(S_p^r\) of cardinality congruent to \(p\) modulo two leaves a perfect matching.
-\end{lemma}
-\begin{proof}
-For \(r=1\) this is a clique of even remaining order. For \(r>1\) use the \(p\) first-letter copies of \(S_p^{r-1}\). Pair those copies whose current number of deleted extreme vertices has the wrong parity; their number is even. For each pair \(i,j\) retain the cross edge \(ij^{r-1}--ji^{r-1}\), remove its endpoints for recursion, and match the remaining vertices in each copy by induction. These endpoints are distinct from the original deleted extreme in each copy, since \(i\ne j\). The matching edges cover exactly the undeleted vertices.
-\end{proof}
-
-Exactly \(p\) of the \(B\) bottom two-level modules have a private extreme. Match the quotient after removing those \(p\) extreme modules by Lemma~\ref{lem:matching}. Predominate all endpoints of edges between different groups (matched pairs or private singletons). Every projected useful move now belongs to its own group only; all omitted cross effects are already predetermined. In the real game S replies in the latest effective D group if unfinished, otherwise in another unfinished group; insert local free D passes when needed. A projected S gain is an actual gain because the projected holes are a subset of real holes. At actual termination each projection is complete; its real moves are counted at most once. This gives
-\[
- p(2p-1)+\frac{B-p}{2}(4p-3)
- =\frac{(4p-3)B+p}{2}.
-\]
-It proves the \(p\ge4\) part of Theorem~\ref{thm:total}, without treating a sum of independent scalar games as an exact whole-game value.
-
-\section{Exact finite values and boundary lifts}
-\label{sec:finite}
-For a remaining-hole set \(H\) and the appropriate neighborhood family \(\mathcal N\), the exact finite recursion is
-\[
- d(H)=1+\min_{A\in\mathcal N,\ A\cap H\ne\varnothing}s(H\setminus A),
- \qquad
- s(H)=1+\max_{A\in\mathcal N,\ A\cap H\ne\varnothing}d(H\setminus A).
-\]
-Both terminal values are zero. With free D passes take the minimum of the displayed D value and \(s(H)\). These recursions are acyclic: real moves strictly decrease holes and a D pass is followed by a real S move. A previously selected vertex is automatically illegal; no extra history is needed. For the standard word graph at \(p=3,n=3\) this gives
-\[
- (g_D,g_S,t_D,t_S)=(12,11,15,15).
-\]
-The computation uses all legal moves, with the original first-difference adjacency checked against the recursive graph construction.
-
-\begin{lemma}[Ordinary live-clique reduction]
-For ordinary games, an exact state consists of the graph of incomplete bottom cliques, their private-hole bits \(q_v\), and debts \(b_v\) equal to the number of holes in clique \(v\) minus its active quotient degree. This holds for reachable unpredominated states and for the boundary games below, which predominate only global extremes.
-\end{lemma}
-\begin{proof}
-An incomplete clique has never received an internal selection. Every edge between incomplete cliques therefore has both endpoint holes (global extremes have no exterior neighbor). The private-hole bit is fixed until completion; the remaining \(b_v-q_v\) holes are accessible by singleton gains from complete neighbors. D need only keep full openings, with a target active neighbor when possible: these gains contain the no-target opening of the same clique and any singleton there. S keeps a singleton if available; otherwise if the active degree is less than \(p\), a no-target opening has gain contained in all targeted openings; if the degree is \(p\) all targets are retained. The continuation principle justifies precisely these inclusion reductions for the respective optimizing player. All retained choices have real representatives. A singleton decreases the debt; an opening removes the clique and increases the debt at each other active neighbor, except the targeted neighbor. A neighbor automatically completed by the received gain is isolated in the surviving active graph and is removed without additional debt propagation. These transitions follow directly from the original port geometry. Induction on the number of holes proves the reduced minimax is exact, with or without the free D pass.
-\end{proof}
-
-At \(n=3\) the quotient has \(p\) groups of \(p\) vertices. The exact canonical representation keeps private labels and endpoints of live intergroup edges, records the live intergroup edge bitmap separately, sorts the anonymous remaining labels within each group and minimizes over simultaneous group permutations. Equality of keys implies an isomorphism of the active labeled graph. Thus, the finite recursion can be evaluated on those classes. For \(p=4,n=3\) the complete ordinary minimax has \(8{,}084{,}979\) completed state-turn entries and gives
-\[
- (g_D,g_S)=(24,23).
-\]
-The recurrence is exhaustive up to the proved reductions. The separate physical gain-family checks verify the reductions; they are not a second full quaternary minimax computation.
-
-For the free-D-pass boundary game on \(S_3^3\), predominate \(k\) global extremes. Their subsets of size \(k\) are equivalent by simultaneous symbol permutation. Exact recursion gives the following local values:
-\[
-\begin{array}{c|cc|cc}
- k&g_D&g_S&t_D&t_S\\\hline
- 0&11&11&15&15\\
- 1&11&11&14&15\\
- 2&11&11&14&14\\
- 3&10&10&14&14
-\end{array}
-\]
-Partition \(S_3^n\) by prefixes of length \(n-3\) into \(C\) three-level blocks. Every crossing edge lands on a local extreme. Exactly three blocks have one private extreme, hence two crossing ports; all others have three. Predominate the crossing ports and project the actual alternating game as in the paired lower proof. The sum of both-start local lower values proves \(g_D,g_S\ge10C+3\) and \(t_D,t_S\ge14C\), finishing Theorem~\ref{thm:total}.
-
-For \(p=4\), predominate all four extremes of \(S_4^3\). The ordinary live-clique computation with the free D pass gives \(22,22\) (8,436,326 completed turn entries). For total games a checked lower-threshold certificate refutes a remaining budget of 26 for both starts. It keeps all real moves (up to gain inclusion and genuine symmetry), requires every D response including a free pass at minimizing nodes, and supplies a maximizing witness at S nodes; leaves are paid by exact predomination and pair-cut values. The root has 60 holes; the certificate contains 905 nodes. Thus, both total local values are at least 27, not necessarily equal to 27. The same block projection proves, for every \(n\ge4\),
-\[
- 22\cdot4^{n-3}\le g_D,g_S\le24\cdot4^{n-3},
- \qquad
- t_D,t_S\ge27\cdot4^{n-3}.
-\]
-All these claims use finite computations with an analytic lift to every level; the lift does not depend on fitting a sequence of values.
-
-\section{Stronger ordinary bounds on infinite families}
 \begin{theorem}
 For both ordinary starting players, if \(p\ge5,\ n\ge4\), the lower bound is
 \((2p-3)p^{n-2}+p^{n-3}\).
@@ -221,7 +130,7 @@ At equality the D-first intersection rule prevents every diagonal opening after 
 
 Use the response scheduling of the previous projection, with free local D passes. A parent play of length at most \(mp\) would make every module cheap and omit no real D move. Every useful sender sends once and requires an arrival. Since all useful sends and arrivals balance within the parent, the senders would form directed cycles, with each outgoing event strictly earlier than its incoming event. This is impossible. Without sends every cheap module is D-first, so the total real D-minus-S count is \(p\), whereas global alternation with free D passes gives at most one. Thus, both auxiliary starts cost at least \(mp+1\). Predominating all local extremes in each three-level parent of the original graph and using the lower projection gives \(p^{n-3}(mp+1)\).
 
-For the second assertion partition into \(C=3^{n-3}\) three-level blocks. The quotient has a factor into three-vertex stars after deleting its three global extremes. In fact for every \(p\ge3\), deleting all global extremes of \(S_p^r\) leaves a \(p\)-vertex star factor. Simultaneously prove the auxiliary deletion of \(a^r,b^r\) and \(b^{r-1}c\) for \(c\notin\{a,b\}\). At \(r=1\) both leave nothing. For the auxiliary deletion use the auxiliary factors inside copies \(a,b\), restoring a star centered at \(ab^{r-1}\) with leaves \(ba^{r-1}\) and \(ab^{r-2}c\). Other copies use bottom cliques. For the all-extremes deletion, use the all-extremes factor in copy zero and auxiliary factors with labels \(j,0\) in the other copies. Restore stars centered at \(j0^{r-1}\) with leaves \(0j^{r-1}\) and \(j0^{r-2}c\) for \(c\notin\{j,0\}\). The word adjacency gives every required edge, and every removed nonglobal vertex is restored once.
+For the second assertion partition into \(C=3^{n-3}\) three-level blocks. The quotient has a factor into three-vertex stars after deleting its three global extremes. In fact for every \(p\ge3\), deleting all global extremes of \(S_p^r\) leaves a \(p\)-vertex star factor. Simultaneously prove the auxiliary statement for the deletion of \(a^r,b^r\) and all words \(b^{r-1}c\) with \(c\notin\{a,b\}\). At \(r=1\) both leave nothing. For the auxiliary deletion use the auxiliary factors inside copies \(a,b\), restoring a star centered at \(ab^{r-1}\) with leaves \(ba^{r-1}\) and all \(ab^{r-2}c\) for \(c\notin\{a,b\}\). Other copies use bottom cliques. For the all-extremes deletion, use the all-extremes factor in copy zero and auxiliary factors with labels \(j,0\) in the other copies. Restore stars centered at \(j0^{r-1}\) with leaves \(0j^{r-1}\) and \(j0^{r-2}c\) for \(c\notin\{j,0\}\). The word adjacency gives every required edge, and every removed nonglobal vertex is restored once.
 
 Give price two to each directed edge from a star center to a leaf, zero to other directions. In a block with holes \(H\) and received-arrival flags \(A\), let \(o_i,r_i\) be outgoing and incoming port prices. An internal move costs two except at a boundary selector \(i\notin A\), where it costs \(2-o_i\). A useful arrival at port \(i\) costs \(r_i\) and removes its hole while adding its flag. D can pass free. For an internal legal selector \(v\), write \(H_v=H\setminus N[v]\), cost \(c_v\); for a new arrival write \(H_i=H\setminus\{i\}\), \(A_i=A\cup\{i\}\). The exact local value recurrence is
 \[
@@ -235,7 +144,8 @@ Empty arrival menus are omitted, and both terminal scores are zero. Every event 
 If a port has received an arrival, its exterior mate has already been selected and is dominated (closed masks), so it cannot make a useful outgoing transfer. Each real move therefore pays at most two units in total internal cost and actual arrival charge, including an internally ineffective D move. Use the same response scheduling in the actual blocks and S's maximizing branch in the recurrence. Arrival events and D choices cannot lower the accumulated cost plus remaining value, and free passes preserve the lower guarantee. On termination the sum of local scores is at least \(64(C-3)/3+66\), while it is at most twice the actual length. This proves \(32C/3+1\). The argument is for ordinary masks only and does not infer a total-game bound.
 \end{proof}
 
-\section{Sharper ordinary bounds at level three}
+\paragraph{Sharper level-three bounds.}
+
 \begin{theorem}
 For every \(p\ge5\), with \(m=2p-3\),
 \[
@@ -279,9 +189,77 @@ Finally, suppose one costly source is D-first and one S-first, with \(Z=0\). The
 \end{proof}
 
 \paragraph{Conditional upper bound.}
-For every \(p\ge3,n\ge3\), if the first actual S selector is not a global extreme, the ordinary length is at most \((2p-2)B-1\). An internal offdiagonal first move at \(ij\) opens row \(i\) and marks \(ji\). D uses sink \(j\), opening the \(p-2\) other rows towards it; then at most \(jj\) remains. Including the first move and intervening S moves, this module costs at most \(1+(p-2)+(p-3)+1=2p-3\). If the first selector is a nonprivate diagonal in module \(A\), it opens a row and marks a diagonal \(rr\) in a distinct module \(A'\). D can respond in \(A'\) at \(kr\) with \(k\ne r\). In \(A\) one whole row is covered, so the residual free-S cap is \(2p-3\): after a real S move opening another row simply open the remaining rows; if S plays a singleton instead, choose its receiving row as sink, and at most one remaining hole needs another action. In \(A'\) the marked sink diagonal and the opened row with reciprocal port in the sink covered give residual cap \(2p-4\), by selecting all remaining nonsink rows towards \(r\). Other modules have a cap of \(2p-2\). Split after these two actual moves and sum the caps by the upper projection; the result is \(2+(2p-3)+(2p-4)+(B-2)(2p-2)=(2p-2)B-1\). This does not exclude an optimal global-extreme S first move, and so is not an unconditional improvement.
+For every \(p\ge3,n\ge3\), in the ordinary S-start game, if the first selector is not a global extreme, the length is at most \((2p-2)B-1\). An internal offdiagonal first move at \(ij\) opens row \(i\) and marks \(ji\). D uses sink \(j\), opening the \(p-2\) other rows towards it; then at most \(jj\) remains. Including the first move and intervening S moves, this module costs at most \(1+(p-2)+(p-3)+1=2p-3\). If the first selector is a nonprivate diagonal in module \(A\), it opens a row and marks a diagonal \(rr\) in a distinct module \(A'\). D can respond in \(A'\) at \(kr\) with \(k\ne r\). In \(A\) one whole row is covered, so the residual free-S cap is \(2p-3\): after a real S move opening another row simply open the remaining rows; if S plays a singleton instead, choose its receiving row as sink, and at most one remaining hole needs another action. In \(A'\) the marked sink diagonal and the opened row with reciprocal port in the sink covered give residual cap \(2p-4\), by selecting all remaining nonsink rows towards \(r\). Other modules have a cap of \(2p-2\). Split after these two actual moves and sum the caps by the upper projection; the result is \(2+(2p-3)+(2p-4)+(B-2)(2p-2)=(2p-2)B-1\). This does not exclude an optimal global-extreme S first move, and so is not an unconditional improvement.
 
-\section{Protected ports and adaptive decompositions}\label{sec:guards}
+\paragraph{Ternary ordinary upper.}
+For \(n\ge5\) write \(m=n-2\) and retain three disjoint special groups in the quotient. For each symbol \(i\) let \(j=i+1\) and \(k=i+2\) modulo 3 and use the four modules
+\[
+ i^m,\quad i^{m-1}j,\quad i^{m-1}k,\quad i^{m-2}ji .
+\]
+Each induces a triangle and pendant edge and includes exactly one private module; there is no edge between these three groups. Let \(L\) denote the split covering game of one group (36 original vertices), keeping actual cut-receiver singletons and no singleton at the private extreme. The exact option-tree certificates give \(L\sim14+J\), hence \(L+L\sim31T\). The free-S values of \(L\) are \((15,16)\); after the internal private-extreme selection they are \((14,15)\).
+
+For a D-start take a minimizing free-S move in one special group, leaving cap 14, and compare the other two to \(31T\). The other split modules each cost at most four, giving \(1+14+31+4(B-12)=4B-2\). For S-first at a global extreme, a minimizing reply leaves cap 13 in that group, giving the same total. For S-first at an offdiagonal \(xy\), a real minimizing reply at \(zy\), where \(z\) is the third symbol, leaves at most the single diagonal \(yy\) in that module. Choose two other special groups; the cost is at most \(2+1+31+4(B-9)=4B-2\). Finally, a nonprivate diagonal first selection marks the diagonal \(rr\) of another module. Reply there at \(kr\) for \(k\ne r\). In the first module a whole row is covered, giving a residual free-S cap three; the second has its sink diagonal and one other row covered, giving cap two by the sink strategy. These adjacent modules can meet at most one special group, so two other groups can be retained. The bound is \(2+3+2+31+4(B-10)=4B-2\). All residual comparisons use the actual covered sets or subsets thereof. Hence, \(g_D,g_S\le4B-2\).
+
+\section{Total domination game}
+
+We ask the corresponding question with open neighborhood masks. Theorem~\ref{thm:base} gives \(t_D=t_S=2p-1\) at level two and \(t_D,t_S\le2p^{n-1}-1\) at every level. The ternary level-three values are both 15; at level four both lie in \([43,45]\). The next theorem gives the general lower and upper estimates. Finite boundary lifts and ternary certificates are shared in Section~\ref{sec:finite}; the common contextual comparison argument is in Section~\ref{sec:contextual}.
+
+\begin{theorem}\label{thm:total}
+For \(p\ge4,n\ge3\), both total values satisfy
+\[
+ \frac{(4p-3)B+p}{2}\ \le\ t_D,t_S\ \le\ 2pB-1.
+\]
+For \(p=3,n=3\) both total values are 15, and for \(p=3,n\ge4\), both are at least \(14\cdot3^{n-3}\).
+\end{theorem}
+
+\paragraph{Total lower.}
+The first selection in a row leaves at most its own vertex undominated. A fresh D row can receive a legal same-row reply whenever another row is unopened: if its selected vertex is undominated select a different row vertex; otherwise select the unused port toward an unopened row (the first selected vertex could not have been that port and already dominated). Thus, for D-start after the first \(p-2\) pairs at least two rows are unopened. The next D move cannot cover both private diagonals. If only one row \(j\) remains unopened after that D move in row \(i\), there are two cases. If \(i\) has a hole \(u\), select an offdiagonal vertex of \(j\) not adjacent to \(u\); there are \(p-1\ge2\) choices and at most one is adjacent to \(u\). This covers \(jj\) but leaves \(u\). If \(i\) is fully dominated, its first move was not \(ij\), so \(ji\) is undominated. Select \(jj\), leaving \(jj\) itself undominated. If two rows are still unopened, one S move cannot cover their two private diagonals. Hence, play lasts at least \(2p-1\) moves.
+
+For S-start first select \(00\), which remains undominated. Use fresh-row replies and otherwise prefer opened-row moves. A forced new opening with at least two unopened rows already costs at least \((k+1)l+1\ge2p-1\) by the preceding port count. Otherwise, after \(p-2\) D/S pairs, either a wasted D opening leaves two unopened private diagonals, or the initial row has only the selection \(00\) and the final unopened row has its private diagonal undominated. Both situations require two more moves after the \(2p-3\) moves already made.
+
+\paragraph{Total upper at every level.}
+Partition into \(K=p^{n-1}\) bottom cliques. Call a clique white, partial, or complete according as zero, some, or all vertices are dominated. Selecting an already dominated vertex in a partial clique completes it by a legal move. Two adjacent white cliques joined at \(a,b\) can be completed in two D turns by choosing \(a\), then \(b\); the second selection is unnecessary if its entire mask has already been covered. A single white clique can be completed in at most two D turns by opening it and then selecting an already dominated vertex. If an intervening S move makes a planned completion redundant, omit it and make a fresh legal move on that D turn.
+
+For D-start, at stable points between such batches let \(d\) count D moves and \(c\) complete cliques. Maintain \(c\ge d\). Prefer a partial clique, then a linked white pair. Only if neither is available use the single-white batch. In that case the immediately preceding S move must have completed a clique, since all remaining incomplete cliques are white; or a redundant planned reply has just saved a D turn. Hence, at the start of the single-white batch \(c\ge d+1\). The extra turn is paid for, and the invariant is preserved. The first turn of a pair starts with at least two incomplete cliques, and the first turn of a single-white batch starts with the surplus and at least one incomplete clique, so neither creates a pending batch beyond the \(K\)-th D move. At that move all cliques are complete. This gives at most \(2K-1\) total moves.
+
+For S-start mark the clique of the initial S selection as a reserve; it has at most one hole. Count only complete nonreserved cliques in \(c\), and maintain \(c\ge d\) as before. Use partial-clique and linked-white-pair moves outside the reserve. If only isolated white nonreserved cliques remain and the reserve is complete, open a white clique and make it the new reserve, counting the old reserve as a newly complete nonreserved clique. If the reserve is incomplete, a single-white batch is paid by a surplus \(c\ge d+1\): the preceding S move could not have filled the still present reserve hole, and either completed a nonreserved clique or saved a planned reply. This case cannot occur on the first D turn: the other \(p-1\) cliques of the initial two-level module are either all white with a link, or at least one is partial. If all nonreserved cliques are complete and the reserve is still incomplete on a D turn, the same surplus gives \(d\le K-2\), so finish within \(K-1\) D moves. As in the D-start case, no batch remains pending after D's \((K-1)\)-st move: a pair requires two incomplete nonreserved cliques at its start and a single-white batch requires surplus. At that point all nonreserved cliques are complete, and S's next legal move, if needed, covers the sole reserve hole. This gives at most \(1+2(K-1)=2K-1\). Together the arguments prove Theorem~\ref{thm:base}.
+
+\paragraph{Linked pairs and the general lower bound.}
+
+The following local argument uses open masks; the ordinary arrival rule cannot simply be substituted.
+
+\begin{lemma}\label{lem:pair}
+Let \(p\ge4\). In \(S_p^2\) predominate all diagonals except \(00\), and allow one adversarial arrival at \(00\) at any time, including before the first move. Allow free D passes, count real internal moves, and require S to make a real internally legal move. Staller guarantees at least \(2p-1\) moves for D-first (first actual move by D), and at least \(2p-2\) for S-first, improved to \(2p-1\) if no arrival occurs before completion.
+\end{lemma}
+\begin{proof}
+Two unopened rows leave their two cross ports undominated. If a terminal history has exactly one unopened row \(j\), each opened \(i\) must have selected \(ij\), and must have another selection in its row to cover \(ij\) itself (its reciprocal port is unselected). Thus, there are at least \(2(p-1)\) moves, or \(2p-1\) if a row has three selections. If no opened-row legal move remains with \(k\) opened, \(l\ge2\) unopened, all \(kl\) ports into those rows were selected. If a diagonal was selected as well, any continuation needs at least \(l\) further moves if all rows open, or \(2(l-1)\) if one is left unopened. The resulting bounds \((k+1)l+1,(k+2)l-1\) are at least \(2p-1\). When \(l=1\), the \(2(p-1)\) count and any triple already suffice. These port counts are unaffected by an arrival at \(00\).
+
+For a fresh D opening in row \(i\), reply with \(ii\) if legal; otherwise the selected vertex was already dominated and could not have been a port to an unopened row. Use a port towards an unopened row. At most one port toward remaining unopened rows is used by this pair; with at least two such rows another legal selection in the pair row exists. At the initial D-first pair a diagonal is selected: an offdiagonal first selection is itself undominated and \(ii\) is legal. After the next D turn at least \(p-2\ge2\) rows are unopened; make a third selection in the first row if D has not done so. Thereafter, use opened-row moves while possible. Any forced opening with two unopened rows already pays the target by the preceding count; a forced final opening with a triple also pays it. Otherwise, only D opens rows. With at most \(2p-2\) real moves D has at most \(p-1\) real turns even with passes, and at most \(p-1\) rows open, contradicting terminality with the triple.
+
+For S-first choose \(00\). Reply in each fresh D row while at least two rows remain unopened, without revisiting row zero. If the first \(p-2\) D turns all open new rows, let \(i\) be the last opened and \(j\) the last unopened row. Vertex \(j0\) is still undominated. If \(ji\) is a hole select \(ji\), leaving it a hole; otherwise D had selected \(ij\) in row \(i\), so choose \(jj\), leaving \(ij\) undominated. Either selection covers \(j0\) and leaves a non-diagonal hole after \(2p-3\) internal moves. It needs a further real move. In the absence of arrival, \(00\) is also a hole and its open neighborhood is disjoint from that of the other indicated hole, so two further moves are needed.
+
+If D passes or plays a nonopening move before this special reply, switch to a triple strategy. A nonopening D move in a paired row already makes a triple; in row zero S can use an unused outgoing port. With a pass and a paired row, use a third selection there; with only row zero started, play a port there, then obtain a triple after the next D turn if necessary. At least two rows remain unopened in these cases. Subsequently, use opened-row moves as above. With at most \(2p-2\) real moves, a wasted real D turn removes at least one potential opening, or an early D pass forces at most \(p-2\) real D moves. Counting the first S opening there are at most \(p-1\) opened rows. Again the triple contradicts completion. This proves both S-first assertions.
+\end{proof}
+
+For two modules joined by one true external edge at their distinguished diagonals, predominate all other extreme ports. Project useful cross effects as arrivals, and use the local strategy of Lemma~\ref{lem:pair} in both modules. After a D action reply in its own unfinished module if possible; otherwise use a started unfinished one before a new one. Insert free D passes to account for consecutive local S turns and omit internally ineffective D actions from the local count. If at least one module starts with D it costs at least \(2p-1\) and the other at least \(2p-2\). If both start with S the first module completes before the second starts, hence without arrival; the same sum applies. Thus, the true pair with retained edge costs at least \(4p-3\) real moves in either local start, also with free D passes. A private singleton whose distinguished port has no exterior edge costs at least \(2p-1\).
+
+\begin{lemma}[Recursive matching]\label{lem:matching}
+Deleting any subset of the \(p\) extreme words of \(S_p^r\) of cardinality congruent to \(p\) modulo two leaves a perfect matching.
+\end{lemma}
+\begin{proof}
+For \(r=1\) this is a clique of even remaining order. For \(r>1\) use the \(p\) first-letter copies of \(S_p^{r-1}\). Pair those copies whose current number of deleted extreme vertices has the wrong parity; their number is even. For each pair \(i,j\) retain the cross edge \(ij^{r-1}--ji^{r-1}\), remove its endpoints for recursion, and match the remaining vertices in each copy by induction. These endpoints are distinct from the original deleted extreme in each copy, since \(i\ne j\). The matching edges cover exactly the undeleted vertices.
+\end{proof}
+
+Exactly \(p\) of the \(B\) bottom two-level modules have a private extreme. Match the quotient after removing those \(p\) extreme modules by Lemma~\ref{lem:matching}. Predominate all endpoints of edges between different groups (matched pairs or private singletons). Every projected useful move now belongs to its own group only; all omitted cross effects are already predetermined. In the real game S replies in the latest effective D group if unfinished, otherwise in another unfinished group; insert local free D passes when needed. A projected S gain is an actual gain because the projected holes are a subset of real holes. At actual termination each projection is complete; its real moves are counted at most once. This gives
+\[
+ p(2p-1)+\frac{B-p}{2}(4p-3)
+ =\frac{(4p-3)B+p}{2}.
+\]
+It proves the \(p\ge4\) part of Theorem~\ref{thm:total}, without treating a sum of independent scalar games as an exact whole-game value.
+
+\paragraph{Protected ports and strengthened lower bounds.}
+
+\label{sec:guards}
 The paired lower bound can be strengthened without evaluating a large original game. We work with open masks throughout this section. Put \(b=2p-2\). In a two-level module retain \(g\) distinct diagonal holes, initially predominate the other diagonals, and allow arbitrary useful arrivals at the retained ports at either turn. A useful arrival removes just its diagonal hole; it does not count as a real internal move. Allow free D passes, but require every S move to have an internal gain. A protected-port strategy is an S-first strategy which guarantees at least \(b\) real internal moves, and at exactly \(b\) guarantees that every retained diagonal selected internally has received a useful arrival before terminality.
 
 \begin{lemma}\label{lem:guard}
@@ -392,7 +370,85 @@ p=11\bmod12,\ n\ge5&(q+1)C-\lfloor p/4\rfloor D-(D+p)/2
 \]
 In the last line \(q=(p-2)/3\). All packings use distinct physical ports; extra edges of the original quotient may be ignored by Theorem~\ref{thm:potential}. The estimates therefore apply to the actual alternating game, not to an independently summed collection of scalar game values.
 
-\section{Contextual upper bounds and finite alternating certificates}
+\paragraph{Contextual upper bounds.}
+
+\begin{theorem}
+For \(p=4,n\ge4\), \(t_D,t_S\le30C\), where \(C=4^{n-3}\). For \(p=4,n=3\) both total values belong to \([28,29]\). For \(p=5,n\ge3\), both total values are at most \((39B-3)/4\).
+\end{theorem}
+\begin{proof}
+For the quaternary upper, pair modules within each bottom \(K_4\) of the quotient. A linked pair consists of two \(S_4^2\) joined at diagonal 11, with the other diagonal receivers allowed as singleton masks. Its two free-S values are exactly 15; the finite recurrence above certifies upper 15 and excludes 14 on a D start. The \(B/2\) pairs therefore cost at most \(15B/2=30C\). At level three use the private-pair versions, omitting the singleton at the private diagonal. Actual prefix certificates give a D-start strategy beginning at word 010, with at most three real prefix moves, and an S-start strategy with at most four. The five S-first orbits have representatives 000,001,010,011,012. At each leaf choose a matching among the three perfect matchings of the four modules and sum the residual free-S caps, using a local D-start cap first when the next real turn is D. Every adversary gain is covered; the two proof trees have respectively 65 and 68 nodes, including 63 and 66 split leaves. The spent moves plus the residual caps are at most 29. The lower 28 follows from Theorem~\ref{thm:total}. Neither endpoint of this interval is claimed exact.
+
+For \(p=5\), let \(P\) be one split \(S_5^2\) total module, with its 25 open masks and all five diagonal singleton options. Let \(G\) be the three-hole game with masks encoded by the integers 1, 2, 7 (its options are \(0,J\)). The exact option-tree recursion, merging identical sets of child IDs, gives 69078 reachable local masks and 384 local tree types. The directed comparison certificates give
+\[
+ K(G,P)=8,\quad K(P,G)=-8,\quad
+ K(4G,7T)=K(7T,4G)=0 .
+\]
+Thus, \(P\sim G+8\), \(4G\sim7T\). Since \(B=4r+1\), the split D-start value is \(8B+7r+1\): \(G\) has D value 1, and \(G+T\) has D value 2. On an actual S start the first move is internal to a module, not an artificial singleton. The resulting local game \(R\) has D value 8 after a diagonal selection and 7 after an offdiagonal selection; \(R+T\) has D value one larger in each case. The finite recurrence checks these comparisons for all 25 selections. The remaining \(4r\) modules contribute \(32r+7rT\) contextually. The first move and the residual D game cost at most \(1+8(B-1)+7r+8=8B+7r+1\). This proves the claimed common bound; for an offdiagonal S-first move the upper is one smaller.
+\end{proof}
+
+To lift a total upper for \(n\ge5\), use split \(S_3^4\) blocks, allowing singleton masks at all three extreme words. The finite contextual certificate has root weight 92: a leaf bounds its weight by splitting into three \(S_3^3\) blocks with all three receiver singletons; an internal node of weight \(q\) verifies every distinct actual gain at weight at most \(q-1\) and one gain at weight at most \(2\lfloor q/2\rfloor-2\). The certificate has 1713 nodes, 1692 leaves, 1705 universal gain checks and 21 minimizing witnesses. By the contextual induction the whole block is at most \(F(92)=46T\). Partitioning \(S_3^n\) into \(3^{n-4}\) such blocks and using the upper projection proves \(t_D,t_S\le46\cdot3^{n-4}\).
+
+\paragraph{Conditional quaternary total upper.}
+Every edge of \(S_p^r\) for even \(p\ge4\) lies in a perfect matching. An internal bottom-clique edge extends by matching the remaining even number of vertices there and all other bottom cliques. For a cross-clique edge use a simple cycle containing its projected edge in \(S_p^{r-1}\): this graph is bridgeless by induction, since each intercopy edge lies on a cycle through a third copy and connected internal paths, and edges internal to a copy lie on cycles by induction. Reserve the two distinct incident ports in each cycle clique, match along the cycle edges, and match the remaining vertices internally. This proves the matching extension.
+
+For \(p=4,n\ge4\) the module quotient has no adjacent pair of private modules. In the physical split-pair games with either two nonprivate modules or one private module, the finite free-S recurrence after any internal offdiagonal first selector, or the linked diagonal first selector, gives a D continuation of at most 13. All 32 selectors of each pair type are covered by the exact symmetry classes. If the first actual S selector is offdiagonal, any perfect matching can be used; if it is a nonprivate diagonal, extend its actual quotient edge to a perfect matching. Ignoring any additional exterior gain of that first selector is safe for the upper projection. Start D in its pair, then use the same free-S split schedule. Other pairs cost at most 15, hence
+\[
+ t_S(S_4^n)\mid\text{nonextreme first selector}
+ \ \le\ 1+13+15(B/2-1)=30C-1 .
+\]
+An unlinked private diagonal first selection is not covered by this saving; the unconditional cap remains \(30C\).
+
+\section{Shared finite certificates and comparison tools}
+
+\label{sec:finite}
+For a remaining-hole set \(H\) and the appropriate neighborhood family \(\mathcal N\), the exact finite recursion is
+\[
+ d(H)=1+\min_{A\in\mathcal N,\ A\cap H\ne\varnothing}s(H\setminus A),
+ \qquad
+ s(H)=1+\max_{A\in\mathcal N,\ A\cap H\ne\varnothing}d(H\setminus A).
+\]
+Both terminal values are zero. With free D passes take the minimum of the displayed D value and \(s(H)\). These recursions are acyclic: real moves strictly decrease holes and a D pass is followed by a real S move. A previously selected vertex is automatically illegal; no extra history is needed. For the standard word graph at \(p=3,n=3\) this gives
+\[
+ (g_D,g_S,t_D,t_S)=(12,11,15,15).
+\]
+The computation uses all legal moves, with the original first-difference adjacency checked against the recursive graph construction.
+
+\begin{lemma}[Ordinary live-clique reduction]
+For ordinary games, an exact state consists of the graph of incomplete bottom cliques, their private-hole bits \(q_v\), and debts \(b_v\) equal to the number of holes in clique \(v\) minus its active quotient degree. This holds for reachable unpredominated states and for the boundary games below, which predominate only global extremes.
+\end{lemma}
+\begin{proof}
+An incomplete clique has never received an internal selection. Every edge between incomplete cliques therefore has both endpoint holes (global extremes have no exterior neighbor). The private-hole bit is fixed until completion; the remaining \(b_v-q_v\) holes are accessible by singleton gains from complete neighbors. D need only keep full openings, with a target active neighbor when possible: these gains contain the no-target opening of the same clique and any singleton there. S keeps a singleton if available; otherwise if the active degree is less than \(p\), a no-target opening has gain contained in all targeted openings; if the degree is \(p\) all targets are retained. The continuation principle justifies precisely these inclusion reductions for the respective optimizing player. All retained choices have real representatives. A singleton decreases the debt; an opening removes the clique and increases the debt at each other active neighbor, except the targeted neighbor. A neighbor automatically completed by the received gain is isolated in the surviving active graph and is removed without additional debt propagation. These transitions follow directly from the original port geometry. Induction on the number of holes proves the reduced minimax is exact, with or without the free D pass.
+\end{proof}
+
+At \(n=3\) the quotient has \(p\) groups of \(p\) vertices. The exact canonical representation keeps private labels and endpoints of live intergroup edges, records the live intergroup edge bitmap separately, sorts the anonymous remaining labels within each group and minimizes over simultaneous group permutations. Equality of keys implies an isomorphism of the active labeled graph. Thus, the finite recursion can be evaluated on those classes. For \(p=4,n=3\) the complete ordinary minimax has \(8{,}084{,}979\) completed state-turn entries and gives
+\[
+ (g_D,g_S)=(24,23).
+\]
+The recurrence is exhaustive up to the proved reductions. The separate physical gain-family checks verify the reductions; they are not a second full quaternary minimax computation.
+
+For the free-D-pass boundary game on \(S_3^3\), predominate \(k\) global extremes. Their subsets of size \(k\) are equivalent by simultaneous symbol permutation. Exact recursion gives the following local values:
+\[
+\begin{array}{c|cc|cc}
+ k&g_D&g_S&t_D&t_S\\\hline
+ 0&11&11&15&15\\
+ 1&11&11&14&15\\
+ 2&11&11&14&14\\
+ 3&10&10&14&14
+\end{array}
+\]
+Partition \(S_3^n\) by prefixes of length \(n-3\) into \(C\) three-level blocks. Every crossing edge lands on a local extreme. Exactly three blocks have one private extreme, hence two crossing ports; all others have three. Predominate the crossing ports and project the actual alternating game as in the paired lower proof. The sum of both-start local lower values proves \(g_D,g_S\ge10C+3\) and \(t_D,t_S\ge14C\), finishing Theorem~\ref{thm:total}.
+
+For \(p=4\), predominate all four extremes of \(S_4^3\). The ordinary live-clique computation with the free D pass gives \(22,22\) (8,436,326 completed turn entries). For total games a checked lower-threshold certificate refutes a remaining budget of 26 for both starts. It keeps all real moves (up to gain inclusion and genuine symmetry), requires every D response including a free pass at minimizing nodes, and supplies a maximizing witness at S nodes; leaves are paid by exact predomination and pair-cut values. The root has 60 holes; the certificate contains 905 nodes. Thus, both total local values are at least 27, not necessarily equal to 27. The same block projection proves, for every \(n\ge4\),
+\[
+ 22\cdot4^{n-3}\le g_D,g_S\le24\cdot4^{n-3},
+ \qquad
+ t_D,t_S\ge27\cdot4^{n-3}.
+\]
+All these claims use finite computations with an analytic lift to every level; the lift does not depend on fitting a sequence of values.
+
+\paragraph{Contextual comparison tools.}\label{sec:contextual}
+For related ordinary-game union and cut methods see \cite{uniongames,cutting}, and for contextual comparisons see \cite{scoring}. We prove the rules below for fixed-mask games.
+
 For a finite covering game \(A\), let \(d(A),s(A)\) denote its two real alternating values, and let \(A+C\) be the disjoint sum with a covering game \(C\). In this section \(A\sim B+c\) means that, in every such context and for either starter, the value of \(A+C\) is the value of \(B+C\) plus the fixed integer \(c\). All masks are fixed, and a legal move removes a nonempty set of holes.
 
 Write \(T\) for the one-move game and \(J\) for the two-hole game with a choice between finishing immediately and leaving \(T\). The identities \(T+T\sim0+2\) and \(J+J\sim3T\) hold. For the first identity either player answers a move in one reserved token by taking the other, restoring the turn in the context. For the second, \(T\le J\le2T\) in every context by predomination and splitting masks. The minimizing player may answer a move in one switch by finishing the other; the maximizing player may answer by leaving a token in the other. The remaining zero, one or two tokens can be compared using the first identity. More explicitly, on a minimizing start, choosing the short move in a switch leaves \(J\le2T\), whereas after any minimizing switch move the maximizing reply in the other leaves at least one token, giving the lower comparison with \(3T\). On a maximizing start the long move leaves \(J+T\ge2T\), whereas a minimizing short reply to either switch move leaves at most one token. Moves in the untouched context are handled inductively on its remaining holes. These comparisons prove both identities for both starts.
@@ -434,51 +490,25 @@ Take the maximum of all included terms, omitting nonexistent options. This recur
 \paragraph{Projection for upper bounds.}
 Partition the actual graph into groups of modules. Split each neighborhood mask into its nonempty intersections with the groups. In the imagined disjoint game maintain a superset of the actual holes: a real S move is represented by one piece meeting an actual hole, whereas a planned D piece is realized by a containing original mask (or an arbitrary legal move when that mask has no actual gain). Extra singleton options for cut receivers are permitted if each lies in an original internal mask. This establishes the upper comparison for the actual game, for either start. It permits arbitrary predomination in the imagined game only insofar as the hole containment is maintained. Local free-S caps can also be summed by responding in S's group while unfinished and inserting virtual S passes when necessary; no pass is used in the original game.
 
-\begin{theorem}
-For \(p=4,n\ge4\), \(t_D,t_S\le30C\), where \(C=4^{n-3}\). For \(p=4,n=3\) both total values belong to \([28,29]\). For \(p=5,n\ge3\), both total values are at most \((39B-3)/4\).
-\end{theorem}
-\begin{proof}
-For the quaternary upper, pair modules within each bottom \(K_4\) of the quotient. A linked pair consists of two \(S_4^2\) joined at diagonal 11, with the other diagonal receivers allowed as singleton masks. Its two free-S values are exactly 15; the finite recurrence above certifies upper 15 and excludes 14 on a D start. The \(B/2\) pairs therefore cost at most \(15B/2=30C\). At level three use the private-pair versions, omitting the singleton at the private diagonal. Actual prefix certificates give a D-start strategy beginning at word 010, with at most three real prefix moves, and an S-start strategy with at most four. The five S-first orbits have representatives 000,001,010,011,012. At each leaf choose a matching among the three perfect matchings of the four modules and sum the residual free-S caps, using a local D-start cap first when the next real turn is D. Every adversary gain is covered; the two proof trees have respectively 65 and 68 nodes, including 63 and 66 split leaves. The spent moves plus the residual caps are at most 29. The lower 28 follows from Theorem~\ref{thm:total}. Neither endpoint of this interval is claimed exact.
-
-For \(p=5\), let \(P\) be one split \(S_5^2\) total module, with its 25 open masks and all five diagonal singleton options. Let \(G\) be the three-hole game with masks encoded by the integers 1, 2, 7 (its options are \(0,J\)). The exact option-tree recursion, merging identical sets of child IDs, gives 69078 reachable local masks and 384 local tree types. The directed comparison certificates give
-\[
- K(G,P)=8,\quad K(P,G)=-8,\quad
- K(4G,7T)=K(7T,4G)=0 .
-\]
-Thus, \(P\sim G+8\), \(4G\sim7T\). Since \(B=4r+1\), the split D-start value is \(8B+7r+1\): \(G\) has D value 1, and \(G+T\) has D value 2. On an actual S start the first move is internal to a module, not an artificial singleton. The resulting local game \(R\) has D value 8 after a diagonal selection and 7 after an offdiagonal selection; \(R+T\) has D value one larger in each case. The finite recurrence checks these comparisons for all 25 selections. The remaining \(4r\) modules contribute \(32r+7rT\) contextually. The first move and the residual D game cost at most \(1+8(B-1)+7r+8=8B+7r+1\). This proves the claimed common bound; for an offdiagonal S-first move the upper is one smaller.
-\end{proof}
-
-\paragraph{Ternary ordinary upper.}
-For \(n\ge5\) write \(m=n-2\) and retain three disjoint special groups in the quotient. For each symbol \(i\) let \(j=i+1\) and \(k=i+2\) modulo 3 and use the four modules
-\[
- i^m,\quad i^{m-1}j,\quad i^{m-1}k,\quad i^{m-2}ji .
-\]
-Each induces a triangle and pendant edge and includes exactly one private module; there is no edge between these three groups. Let \(L\) denote the split covering game of one group (36 original vertices), keeping actual cut-receiver singletons and no singleton at the private extreme. The exact option-tree certificates give \(L\sim14+J\), hence \(L+L\sim31T\). The free-S values of \(L\) are \((15,16)\); after the internal private-extreme selection they are \((14,15)\).
-
-For a D-start take a minimizing free-S move in one special group, leaving cap 14, and compare the other two to \(31T\). The other split modules each cost at most four, giving \(1+14+31+4(B-12)=4B-2\). For S-first at a global extreme, a minimizing reply leaves cap 13 in that group, giving the same total. For S-first at an offdiagonal \(xy\), a real minimizing reply at \(zy\), where \(z\) is the third symbol, leaves at most the single diagonal \(yy\) in that module. Choose two other special groups; the cost is at most \(2+1+31+4(B-9)=4B-2\). Finally, a nonprivate diagonal first selection marks the diagonal \(rr\) of another module. Reply there at \(kr\) for \(k\ne r\). In the first module a whole row is covered, giving a residual free-S cap three; the second has its sink diagonal and one other row covered, giving cap two by the sink strategy. These adjacent modules can meet at most one special group, so two other groups can be retained. The bound is \(2+3+2+31+4(B-10)=4B-2\). All residual comparisons use the actual covered sets or subsets thereof. Hence, \(g_D,g_S\le4B-2\).
-
 \paragraph{Finite ternary certificates and the total upper lift.}
 At level four split into three \(S_3^3\) blocks with singleton options at their two actual external receivers. At every residual compute an upper weight for each block by the preceding recursion, taking the minimum of the free-S cap weight and the admissible child-based weights. The sum of the three weights bounds the actual residual by its floor or ceiling half according to the next turn. A finite alternating upper proof either terminates in such a leaf or supplies one legal D child and all S children (a child leaving fewer holes may be omitted only if a checked retained child leaves a superset). Budgets decrease by one on every prefix move. The ordinary certificate at budget 34 has 39728 nodes, 33421 leaves and 52428 independently checked universal gain obligations. The total certificate at budget 45 has 7680 nodes, 7044 leaves and 8655 universal S gains. These establish both ordinary uppers 34 and both total uppers 45; no unproved search leaf is used.
 
 For the total lower at level four, the directional cut rule deletes either the receiver of each crossing open mask or its entire source-side internal gain. The residual is then a disjoint game. Use the three blocks with retained global masks (bit indices in lexicographic word order) \texttt{0x7ffdfff}, \texttt{0x1ffffff0000000}, and \texttt{0x1fff7fe00000000000000}. Here the leading zero bits are immaterial. The cut deletes each crossing receiver or the corresponding entire internal source gain, as required; direct literal restriction of all 81 masks confirms the separated gain families. The first two blocks have contextual lower weights 30 and 28 by the free-D recurrence, and the third, plus a token, has values 14 and 15 by the exact recurrence. The fixed even offset is 28, yielding the S lower 43. For a D start the finite certificate covers all 81 possible first selectors. For each it gives a legal S reply and one of the 64 directional cuts, with residual block lower weights summing to at least 82. The free-D recurrence and child-based lower comparisons above certify these weights. The residual D-start lower is 41, so the two prefix moves give 43. The resulting intervals at level four are \([33,34]\) for both ordinary starts and \([43,45]\) for both total starts.
 
-To lift a total upper for \(n\ge5\), use split \(S_3^4\) blocks, allowing singleton masks at all three extreme words. The finite contextual certificate has root weight 92: a leaf bounds its weight by splitting into three \(S_3^3\) blocks with all three receiver singletons; an internal node of weight \(q\) verifies every distinct actual gain at weight at most \(q-1\) and one gain at weight at most \(2\lfloor q/2\rfloor-2\). The certificate has 1713 nodes, 1692 leaves, 1705 universal gain checks and 21 minimizing witnesses. By the contextual induction the whole block is at most \(F(92)=46T\). Partitioning \(S_3^n\) into \(3^{n-4}\) such blocks and using the upper projection proves \(t_D,t_S\le46\cdot3^{n-4}\).
-
-\paragraph{Conditional quaternary total upper.}
-Every edge of \(S_p^r\) for even \(p\ge4\) lies in a perfect matching. An internal bottom-clique edge extends by matching the remaining even number of vertices there and all other bottom cliques. For a cross-clique edge use a simple cycle containing its projected edge in \(S_p^{r-1}\): this graph is bridgeless by induction, since each intercopy edge lies on a cycle through a third copy and connected internal paths, and edges internal to a copy lie on cycles by induction. Reserve the two distinct incident ports in each cycle clique, match along the cycle edges, and match the remaining vertices internally. This proves the matching extension.
-
-For \(p=4,n\ge4\) the module quotient has no adjacent pair of private modules. In the physical split-pair games with either two nonprivate modules or one private module, the finite free-S recurrence after any internal offdiagonal first selector, or the linked diagonal first selector, gives a D continuation of at most 13. All 32 selectors of each pair type are covered by the exact symmetry classes. If the first actual S selector is offdiagonal, any perfect matching can be used; if it is a nonprivate diagonal, extend its actual quotient edge to a perfect matching. Ignoring any additional exterior gain of that first selector is safe for the upper projection. Start D in its pair, then use the same free-S split schedule. Other pairs cost at most 15, hence
-\[
- t_S(S_4^n)\mid\text{nonextreme first selector}
- \ \le\ 1+13+15(B/2-1)=30C-1 .
-\]
-An unlinked private diagonal first selection is not covered by this saving; the unconditional cap remains \(30C\).
-
 \section{Scope and reproducibility}
-The exact general values at level three for \(p\ge5\), and the all-parameter exact values beyond the stated cases, are not established. The two starting players may differ, as the exact ternary and quaternary ordinary examples show. The upper and lower strategies here use different directions of predomination and must not be interchanged. The accompanying proof-material archive supplies the finite recurrences, selected original witnesses and instructions for exact computations and certificate replay. Recalculation of the larger finite tables is optional for reading the analytic arguments; it is not an assertion of an end-to-end formal machine verification. No end-to-end formal machine verification of this article is claimed.
+
+The lower bounds in Theorems~\ref{thm:base}, \ref{thm:ordinary} and~\ref{thm:total} strictly improve the corresponding cited lower bounds on their stated domains. The preceding sections give further finite and infinite subfamilies; no interval of positive width is asserted to be an exact value.
+
+Exact values at level three for \(p\ge5\) and beyond the stated cases remain open. The starts may differ, as the exact ternary and quaternary ordinary examples show. The upper and lower strategies use opposite directions of predomination and must not be interchanged. The proof-material archive supplies finite recurrences, selected original witnesses and instructions for exact computation and certificate replay. Recalculation of large tables is optional for reading the analytic arguments. No end-to-end formal machine verification is claimed.
 
 This work was carried out with substantial assistance from GPT-6.2.
 \begin{thebibliography}{9}
-\bibitem{baseline} Dravec, Johnston and Klavzar, \emph{Domination game and total domination game played on Sierpinski graphs}, Bull. Aust. Math. Soc., 2026, \href{https://doi.org/10.1017/S0004972726102159}{DOI:10.1017/S0004972726102159}, \href{https://arxiv.org/abs/2608.21225}{arXiv:2608.21225}.
+\bibitem{baseline} Dravec, Johnston and Klavzar, \emph{Domination game and total domination game played on Sierpinski graphs}, Bull. Aust. Math. Soc., 2026, \href{https://doi.org/10.1017/S0004972726102159}{\underline{DOI}}, \href{https://arxiv.org/abs/2608.21225}{\underline{arXiv}}.
+\bibitem{ordinarygame} B. Bre\v{s}ar, S. Klav\v{z}ar and D. F. Rall, \emph{Domination game and an imagination strategy}, SIAM J. Discrete Math. 24 (2010), 979--991. \href{https://doi.org/10.1137/100786800}{\underline{DOI}}.
+\bibitem{totalgame} M. A. Henning, S. Klav\v{z}ar and D. F. Rall, \emph{Total version of the domination game}, Graphs Combin. 31 (2015), 1453--1462. \href{https://doi.org/10.1007/s00373-014-1470-9}{\underline{DOI}}.
+\bibitem{kinnersley} W. B. Kinnersley, D. B. West and R. Zamani, \emph{Extremal problems for game domination number}, SIAM J. Discrete Math. 27 (2013), 2090--2107. \href{https://doi.org/10.1137/120884742}{\underline{DOI}}.
+\bibitem{uniongames} P. Dorbec, G. Ko\v{s}mrlj and G. Renault, \emph{The domination game played on unions of graphs}, Discrete Math. 338 (2015), 71--79. \href{https://doi.org/10.1016/j.disc.2014.08.024}{\underline{DOI}}.
+\bibitem{cutting} P. Dorbec, M. A. Henning, S. Klav\v{z}ar and G. Ko\v{s}mrlj, \emph{Cutting lemma and union lemma for the domination game}, Discrete Math. 342 (2019), 1213--1222. \href{https://doi.org/10.1016/j.disc.2019.01.007}{\underline{DOI}}, \href{https://arxiv.org/abs/1802.07713}{\underline{arXiv}}.
+\bibitem{scoring} U. Larsson, R. J. Nowakowski, J. P. Neto and C. P. Santos, \emph{Guaranteed scoring games}, Electron. J. Combin. 23 (2016), P3.27. \href{https://doi.org/10.37236/5417}{\underline{DOI}}, \href{https://arxiv.org/abs/1505.07905}{\underline{arXiv}}.
 \end{thebibliography}
 \end{document}
