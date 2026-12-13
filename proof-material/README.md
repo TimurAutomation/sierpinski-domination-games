@@ -15,4 +15,4 @@ Extract into an empty working directory. Python scripts use the standard library
 - **Pivot potentials:** run the three `verify-*.py` readers in the pivot directory. Expected values 7,7,11,8 with 502 nodes and 996 child obligations; these small certificates do not require re-solving the large exponential potential tables.
 - **Pentary contextual identity:** `python context.py context-certificate.json` replays the exact tree and directed comparison certificate.
 
-The proof data support precisely the statements and hypotheses in the article. No full formal verification of the composite article is claimed.
+The proof data support precisely the statements and hypotheses in the article.
