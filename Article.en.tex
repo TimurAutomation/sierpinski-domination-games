@@ -1,7 +1,6 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[12pt,a4paper]{article}
 \usepackage[T1]{fontenc}
-\AtBeginDocument{\DeclareFontShape{T1}{lmr}{m}{n}{<-10> ec-lmr10 <10-12> ec-lmr10 <12-> ec-lmr12}{}}
-\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
+\usepackage[margin=26mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
@@ -18,16 +17,18 @@
 \title{Improved Bounds for Domination Games on Sierpinski Graphs}
 \author{Timur Bakhodirkhodzhaev}
 \date{13 December 2026}
-\hypersetup{pdftitle={Improved Bounds for Domination Games on Sierpinski Graphs},pdfauthor={Timur Bakhodirkhodzhaev}}
+\hypersetup{pdftitle={Improved Bounds for Domination Games on Sierpinski Graphs},pdfauthor={Timur Bakhodirkhodzhaev},pdfsubject={DOI: 10.5281/zenodo.25152203}}
 \DeclareMathSizes{10.95}{10}{8}{8}
 \DeclareMathSizes{10}{10}{8}{8}
 \DeclareMathSizes{9}{10}{8}{8}
 \DeclareMathSizes{8}{10}{8}{8}
 \DeclareMathSizes{11}{11}{8}{8}
+\DeclareMathSizes{12}{12}{9}{7}
 \renewenvironment{abstract}{%
 \par\smallskip\begingroup\leftskip=4mm\rightskip=4mm plus 1.5em\relax
 \fontsize{11}{13.5}\selectfont\noindent{\fontsize{12}{14}\selectfont\bfseries Abstract}\par\smallskip\noindent
 }{\par\smallskip\endgroup\smallskip}
+\newcommand{\KeepBlock}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by -\pagetotal\ifdim\dimen0<#1\relax\newpage\fi\endgroup}
 \begin{document}
 \begin{center}
 \vspace*{-3mm}
@@ -41,8 +42,11 @@
 \begin{abstract}
 We study ordinary and total domination games, with either starting player, on the standard Sierpinski word graphs \(S_p^n\). For all \(p\ge3\), the four level-two values are respectively \(2p-2,2p-2,2p-1,2p-1\). On the entire range \(p\ge3,n\ge3\) we improve the known lower bounds for both ordinary and both total games. The proof uses useful intermodule transfers, their chronological order, and arrival-robust strategies combined with a recursive matching. A movable reserve gives a common total-game upper bound. We also give exact level-three values for the ternary games and the quaternary ordinary games and stronger bounds obtained from finite boundary games. The all-parameter exact values remain open.
 \end{abstract}
-\begingroup\let\footnotesize\small\renewcommand{\thefootnote}{}\footnotetext{\normalfont \textbf{Keywords:} Sierpinski graph, domination game, total domination game, recursive strategy, minimax.\par
-\textbf{MSC2020:} 05C69, 05C57.}\endgroup
+\begingroup
+\begin{NoHyper}
+\renewcommand{\thefootnote}{}\footnotetext{\footnotesize\textbf{Keywords:} Sierpinski graph, domination game, total domination game, recursive strategy, minimax.\\ \textbf{MSC2020:} 05C69 (primary), 05C57 (secondary).}
+\end{NoHyper}
+\endgroup
 
 \section{Common definitions and level-two result}
 
@@ -111,7 +115,7 @@ Every other group contains an expensive module, multi-arrival cheap module, or a
 \]
 This proves the integral lower in Theorem~\ref{thm:ordinary}; its upper is the cited bound.
 
-\pagebreak
+\KeepBlock{150pt}
 \paragraph{Stronger bounds on infinite families.}
 
 \begin{theorem}
@@ -144,6 +148,7 @@ Empty arrival menus are omitted, and both terminal scores are zero. Every event 
 If a port has received an arrival, its exterior mate has already been selected and is dominated (closed masks), so it cannot make a useful outgoing transfer. Each real move therefore pays at most two units in total internal cost and actual arrival charge, including an internally ineffective D move. Use the same response scheduling in the actual blocks and S's maximizing branch in the recurrence. Arrival events and D choices cannot lower the accumulated cost plus remaining value, and free passes preserve the lower guarantee. On termination the sum of local scores is at least \(64(C-3)/3+66\), while it is at most twice the actual length. This proves \(32C/3+1\). The argument is for ordinary masks only and does not infer a total-game bound.
 \end{proof}
 
+\KeepBlock{165pt}
 \paragraph{Sharper level-three bounds.}
 
 \begin{theorem}
@@ -370,6 +375,7 @@ p=11\bmod12,\ n\ge5&(q+1)C-\lfloor p/4\rfloor D-(D+p)/2
 \]
 In the last line \(q=(p-2)/3\). All packings use distinct physical ports; extra edges of the original quotient may be ignored by Theorem~\ref{thm:potential}. The estimates therefore apply to the actual alternating game, not to an independently summed collection of scalar game values.
 
+\KeepBlock{165pt}
 \paragraph{Contextual upper bounds.}
 
 \begin{theorem}
@@ -501,6 +507,8 @@ The lower bounds in Theorems~\ref{thm:base}, \ref{thm:ordinary} and~\ref{thm:tot
 
 Exact values at level three for \(p\ge5\) and beyond the stated cases remain open. The starts may differ, as the exact ternary and quaternary ordinary examples show. The upper and lower strategies use opposite directions of predomination and must not be interchanged. The proof-material archive supplies finite recurrences, selected original witnesses and instructions for exact computation and certificate replay. Recalculation of large tables is optional for reading the analytic arguments. No end-to-end formal machine verification is claimed.
 
+The accompanying software repository is cited in \cite{software}.
+
 This work was carried out with substantial assistance from GPT-6.2.
 \begin{thebibliography}{9}
 \bibitem{baseline} Dravec, Johnston and Klavzar, \emph{Domination game and total domination game played on Sierpinski graphs}, Bull. Aust. Math. Soc., 2026, \href{https://doi.org/10.1017/S0004972726102159}{\underline{DOI}}, \href{https://arxiv.org/abs/2608.21225}{\underline{arXiv}}.
@@ -510,5 +518,6 @@ This work was carried out with substantial assistance from GPT-6.2.
 \bibitem{uniongames} P. Dorbec, G. Ko\v{s}mrlj and G. Renault, \emph{The domination game played on unions of graphs}, Discrete Math. 338 (2015), 71--79. \href{https://doi.org/10.1016/j.disc.2014.08.024}{\underline{DOI}}.
 \bibitem{cutting} P. Dorbec, M. A. Henning, S. Klav\v{z}ar and G. Ko\v{s}mrlj, \emph{Cutting lemma and union lemma for the domination game}, Discrete Math. 342 (2019), 1213--1222. \href{https://doi.org/10.1016/j.disc.2019.01.007}{\underline{DOI}}, \href{https://arxiv.org/abs/1802.07713}{\underline{arXiv}}.
 \bibitem{scoring} U. Larsson, R. J. Nowakowski, J. P. Neto and C. P. Santos, \emph{Guaranteed scoring games}, Electron. J. Combin. 23 (2016), P3.27. \href{https://doi.org/10.37236/5417}{\underline{DOI}}, \href{https://arxiv.org/abs/1505.07905}{\underline{arXiv}}.
+\bibitem{software} T. Bakhodirkhodzhaev, \emph{Sierpinski domination games --- supporting software}, 2026. \href{https://github.com/TimurAutomation/sierpinski-domination-games}{\underline{GitHub}}.
 \end{thebibliography}
 \end{document}

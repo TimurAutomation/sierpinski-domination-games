@@ -1,5 +1,5 @@
 # Version 1.0.1
 
-The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. No new computation or formal acceptance is claimed.
+The new edition expands scientific attribution and groups the seven theorems around ordinary and total games, with corrected typography, proof links, and metadata. Mathematical theorem and proof bodies and the distributed computational archive are unchanged.
 
 Previous edition: https://doi.org/10.5281/zenodo.25116634

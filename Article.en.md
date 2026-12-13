@@ -23,13 +23,13 @@ $$
 
 For every $p\ge3,n\ge2$, both total values are at most $2p^{n-1}-1$.
 
-[Statement](Article.en.pdf#page=1) · [Ordinary argument](Article.en.pdf#page=2) · [Total argument](Article.en.pdf#page=9).
+[Theorem 1 in the article](Article.en.pdf#page=2).
 
 ## Main results
 
 ### 1. Ordinary domination game values on Sierpinski graphs
 
-The exact level-two ordinary values follow from [Theorem 1 in the article](Article.en.pdf#page=1).
+The exact level-two ordinary values follow from [Theorem 1 in the article](Article.en.pdf#page=2).
 
 #### Theorem 2 — General ordinary-game bounds
 
@@ -41,7 +41,7 @@ $$
  \ \le\ g_D,g_S\ \le\ (2p-2)B.
 $$
 
-[Statement and proof](Article.en.pdf#page=2).
+[Theorem 2 in the article](Article.en.pdf#page=2).
 
 #### Theorem 4 — Stronger ordinary bounds on infinite families
 
@@ -49,7 +49,7 @@ For both ordinary starting players, if $p\ge5,\ n\ge4$, the lower bound is
 $(2p-3)p^{n-2}+p^{n-3}$.
 For $p=3,\ n\ge4$, the lower bound is $32\cdot3^{n-4}+1$.
 
-[Statement and proof](Article.en.pdf#page=4).
+[Theorem 4 in the article](Article.en.pdf#page=4).
 
 #### Theorem 5 — Sharper ordinary bounds at level three
 
@@ -63,11 +63,11 @@ $$
 
 For $p\ge6$ the D-start lower bound improves to $mp+3$. For either start the upper bound remains $2p(p-1)$; the bounds are not claimed exact.
 
-[Statement and proof](Article.en.pdf#page=5).
+[Theorem 5 in the article](Article.en.pdf#page=6).
 
 ### 2. Total domination game values on Sierpinski graphs
 
-The shared level-two result is [Theorem 1 in the article](Article.en.pdf#page=1).
+The shared level-two result is [Theorem 1 in the article](Article.en.pdf#page=2).
 
 #### Theorem 6 — General total-game bounds
 
@@ -81,7 +81,7 @@ $$
 
 For $p=3,n=3$ both total values are 15, and for $p=3,n\ge4$, both are at least $14\cdot3^{n-3}$.
 
-[Statement and proof](Article.en.pdf#page=9) · [Supporting lemmas](Article.en.pdf#page=10).
+[Theorem 6 in the article](Article.en.pdf#page=11).
 
 #### Theorem 10 — Protected-port composition bound
 
@@ -100,13 +100,13 @@ $$
 t_D(S_p^n),t_S(S_p^n)\ge(2p-1)B-W_g(V(F)).
 $$
 
-[Statement and proof](Article.en.pdf#page=13).
+[Theorem 10 in the article](Article.en.pdf#page=16).
 
 #### Theorem 11 — Contextual total-game upper bounds
 
 For $p=4,n\ge4$, $t_D,t_S\le30C$, where $C=4^{n-3}$. For $p=4,n=3$ both total values belong to $[28,29]$. For $p=5,n\ge3$, both total values are at most $(39B-3)/4$.
 
-[Statement and proof](Article.en.pdf#page=16) · [Comparison tools](Article.en.pdf#page=17).
+[Theorem 11 in the article](Article.en.pdf#page=20).
 
 ## Shared finite results and proof material
 
@@ -125,6 +125,8 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 - U. Larsson, R. J. Nowakowski, J. P. Neto and C. P. Santos, Guaranteed scoring games, Electron. J. Combin. 23 (2016), P3.27. arXiv:1505.07905. [DOI](https://doi.org/10.37236/5417)
 
 **Keywords:** Sierpinski graph, domination game, total domination game, recursive strategy, minimax.
+
+- T. Bakhodirkhodzhaev, Sierpinski domination games — supporting software, 2026. [GitHub](https://github.com/TimurAutomation/sierpinski-domination-games).
 
 ## Files
 
