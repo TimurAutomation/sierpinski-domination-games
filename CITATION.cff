@@ -6,7 +6,7 @@ authors:
   - family-names: Bakhodirkhodzhaev
     given-names: Timur
     orcid: https://orcid.org/0009-0009-0068-8582
-version: "1.0.1"
+version: "2.0.0"
 license: Apache-2.0
 keywords:
   - "Sierpinski graph"
@@ -34,7 +34,7 @@ preferred-citation:
     - family-names: Bakhodirkhodzhaev
       given-names: Timur
       orcid: https://orcid.org/0009-0009-0068-8582
-  version: "1.0.1"
+  version: "2.0.0"
   year: 2026
-  doi: 10.5281/zenodo.25152203
-  url: https://doi.org/10.5281/zenodo.25152203
+  doi: 10.5281/zenodo.25259032
+  url: https://doi.org/10.5281/zenodo.25259032

@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "Improved Bounds for Domination Games on Sierpinski Graphs — supporting code",
   "description": "Exact finite computation and certificate reproduction for the accompanying mathematical article.",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "author": [
     {
       "@type": "Person",
@@ -20,7 +20,7 @@
   "referencePublication": {
     "@type": "ScholarlyArticle",
     "name": "Improved Bounds for Domination Games on Sierpinski Graphs",
-    "identifier": "10.5281/zenodo.25152203"
+    "identifier": "10.5281/zenodo.25259032"
   },
   "softwareRequirements": [
     "Python 3.10+",
