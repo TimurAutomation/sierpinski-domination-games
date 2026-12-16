@@ -142,7 +142,7 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Ar
 - [LaTeX source](Article.en.tex)
 - Computational proof material: [Proof-Material.zip](https://doi.org/10.5281/zenodo.25259032); source tree: [proof-material/](https://github.com/TimurAutomation/sierpinski-domination-games/tree/v1/proof-material) (unchanged from the first edition)
 
-The archive contains its own reproduction instructions and SHA-256 checksums. The article distinguishes exact values, proved bounds and open cases. No end-to-end formal machine verification of this article is claimed.
+The archive contains its own reproduction instructions and SHA-256 checksums. The article distinguishes exact values, proved bounds and open cases.
 
 This work was carried out with substantial assistance from GPT-6.2.
 
@@ -154,13 +154,13 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for executable commands and the dis
 
 Run the three Python scripts in proof-material/pivot/ from any directory. Other exact finite computations and certificate replays are described in proof-material/README.md. Python 3.10+ and stable Rust (edition 2021) are used; large guard replays can be resource intensive.
 
-15 Rust sources passed compile/type checks; the three small Python pivot consumers verified four existing witnesses (values 7, 7, 11, 8; 502 nodes, 996 child obligations). Larger guard, contextual and finite-minimax results reuse the existing checked computations; they were not all rerun for this edition. No new formal verification or human peer review is claimed.
+15 Rust sources passed compile/type checks; the three small Python pivot consumers verified four existing witnesses (values 7, 7, 11, 8; 502 nodes, 996 child obligations). Larger guard, contextual and finite-minimax results reuse the existing checked computations; they were not all rerun for this edition.
 
 The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25259032) contains the complete certificate material and its own README. The source repository exposes the same member bytes under proof-material/. The archive checksum file covers the full proof-material tree.
 
 ## Citation and rights
 
-See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. The marked-port finite cases are reproduced by the separate checker. No new formal acceptance is claimed.
+See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. The marked-port finite cases are reproduced by the separate checker.
 
 The article and original scientific material are CC BY 4.0; original supporting code is Apache-2.0, to the extent rights are held. See [LICENSING.md](LICENSING.md) and the full license texts in the proof archive.
 

@@ -12,6 +12,4 @@ The marked-port results extend the upper bounds for the total game. Previously p
 
 The [previous edition](https://doi.org/10.5281/zenodo.25152203) and [first edition](https://doi.org/10.5281/zenodo.25116634) remain available unchanged. The companion Proof-Material.zip is available with the article at [Zenodo](https://doi.org/10.5281/zenodo.25259032).
 
-The marked-port revision and its dyadic upper bounds are proved in Section 5. The additional checker and finite comparison data are in [Marked-Port-Proof.zip](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Marked-Port-Proof.zip) and [the source tree](proof-material/marked/). Previously distributed proof material is unchanged.
-
-The previous version also has a separately preserved [editorial reading copy](reading-edition/Article.en.pdf) and [reading-copy source](reading-edition/Article.en.tex). Those files explain the previously archived version, not the marked-port results.
+The marked-port revision and its dyadic upper bounds are proved in Section 5. The additional checker and finite comparison data are in [Marked-Port-Proof.zip](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Marked-Port-Proof.zip) and the repository directory `proof-material/marked/`. Previously distributed proof material is unchanged.
