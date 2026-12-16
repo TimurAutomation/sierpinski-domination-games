@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "Improved Bounds for Domination Games on Sierpinski Graphs — supporting code",
   "description": "Exact finite computation and certificate reproduction for the accompanying mathematical article.",
-  "version": "2.0.0",
+  "version": "1.0.2",
   "author": [
     {
       "@type": "Person",
