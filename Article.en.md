@@ -23,13 +23,13 @@ $$
 
 For every $p\ge3,n\ge2$, both total values are at most $2p^{n-1}-1$.
 
-[Theorem 1 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=2).
+[Theorem 1 in the article](Article.en.pdf#page=2).
 
 ## Main results
 
 ### 1. Ordinary domination game values on Sierpinski graphs
 
-The exact level-two ordinary values follow from [Theorem 1 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=2).
+The exact level-two ordinary values follow from [Theorem 1 in the article](Article.en.pdf#page=2).
 
 #### Theorem 2 — General ordinary-game bounds
 
@@ -41,7 +41,7 @@ $$
  \ \le\ g_D,g_S\ \le\ (2p-2)B.
 $$
 
-[Theorem 2 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=2).
+[Theorem 2 in the article](Article.en.pdf#page=2).
 
 #### Theorem 4 — Stronger ordinary bounds on infinite families
 
@@ -49,7 +49,7 @@ For both ordinary starting players, if $p\ge5,\ n\ge4$, the lower bound is
 $(2p-3)p^{n-2}+p^{n-3}$.
 For $p=3,\ n\ge4$, the lower bound is $32\cdot3^{n-4}+1$.
 
-[Theorem 4 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=4).
+[Theorem 4 in the article](Article.en.pdf#page=4).
 
 #### Theorem 5 — Sharper ordinary bounds at level three
 
@@ -63,11 +63,11 @@ $$
 
 For $p\ge6$ the D-start lower bound improves to $mp+3$. For either start the upper bound remains $2p(p-1)$; the bounds are not claimed exact.
 
-[Theorem 5 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=6).
+[Theorem 5 in the article](Article.en.pdf#page=6).
 
 ### 2. Total domination game values on Sierpinski graphs
 
-The shared level-two result is [Theorem 1 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=2).
+The shared level-two result is [Theorem 1 in the article](Article.en.pdf#page=2).
 
 #### Theorem 6 — General total-game bounds
 
@@ -81,7 +81,7 @@ $$
 
 For $p=3,n=3$ both total values are 15, and for $p=3,n\ge4$, both are at least $14\cdot3^{n-3}$.
 
-[Theorem 6 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=11).
+[Theorem 6 in the article](Article.en.pdf#page=11).
 
 #### Theorem 10 — Protected-port composition bound
 
@@ -100,19 +100,25 @@ $$
 t_D(S_p^n),t_S(S_p^n)\ge(2p-1)B-W_g(V(F)).
 $$
 
-[Theorem 10 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=16).
+[Theorem 10 in the article](Article.en.pdf#page=16).
 
 #### Theorem 11 — Contextual total-game upper bounds
 
 For $p=4,n\ge4$, $t_D,t_S\le30C$, where $C=4^{n-3}$. For $p=4,n=3$ both total values belong to $[28,29]$. For $p=5,n\ge3$, both total values are at most $(39B-3)/4$.
 
-[Theorem 11 in the article](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=20).
+[Theorem 11 in the article](Article.en.pdf#page=20).
 
 ## Shared finite results and proof material
 
 Additional finite results in the manuscript: at $p=3,n=3$, $(g_D,g_S,t_D,t_S)=(12,11,15,15)$; at $p=4,n=3$, $(g_D,g_S)=(24,23)$. Both ternary ordinary values at level four lie in $[33,34]$, and both total values lie in $[43,45]$. At higher levels the manuscript establishes $g_D,g_S\le 4B-2$ for $p=3,n\ge5$ and $t_D,t_S\le46\cdot3^{n-4}$ for $p=3,n\ge5$. These intervals are not exact values.
 
-The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf). The all-parameter classification remains open beyond the stated results.
+#### Theorem 13: Marked ports and improved total-game upper bounds
+
+An ordinary marked level-two block is equivalent to 2p-2 forced moves in every disjoint covering-game context. A total level-two block with at least one mark has start values 2p-1 and 2p. For levels n at least three, let U=(2p-delta)p^(n-2), with delta=1/2 for p=3,4 and delta=2^(1-p) for p at least five. The total-game values are at most 2 floor(U/2)+1 for a Dominator start and 2 ceil(U/2) for a Staller start. Take the smaller of these and the prior bounds where applicable.
+
+[Theorem 13 in the article](Article.en.pdf#page=25).
+
+The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Article.en.pdf). The all-parameter classification remains open beyond the stated results.
 
 ## References
 
@@ -130,11 +136,11 @@ The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](ht
 
 ## Files
 
-- [Article (PDF)](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf)
+- [Article (PDF)](Article.en.pdf)
 - [LaTeX source](Article.en.tex)
 - Computational proof material: [Proof-Material.zip](https://doi.org/10.5281/zenodo.25259032); source tree: [proof-material/](https://github.com/TimurAutomation/sierpinski-domination-games/tree/v1/proof-material) (unchanged from the first edition)
 
-The archive contains its own reproduction instructions and SHA-256 checksums. The article distinguishes exact values, proved bounds and open cases.
+The archive contains its own reproduction instructions and SHA-256 checksums. The article distinguishes exact values, proved bounds and open cases. No end-to-end formal machine verification of this article is claimed.
 
 This work was carried out with substantial assistance from GPT-6.2.
 
@@ -144,13 +150,13 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for executable commands and the dis
 
 Run the three Python scripts in proof-material/pivot/ from any directory. Other exact finite computations and certificate replays are described in proof-material/README.md. Python 3.10+ and stable Rust (edition 2021) are used; large guard replays can be resource intensive.
 
-15 Rust sources passed compile/type checks; the three small Python pivot consumers verified four existing witnesses (values 7, 7, 11, 8; 502 nodes, 996 child obligations). Larger guard, contextual and finite-minimax results reuse the existing checked computations; they were not all rerun for this edition.
+15 Rust sources passed compile/type checks; the three small Python pivot consumers verified four existing witnesses (values 7, 7, 11, 8; 502 nodes, 996 child obligations). Larger guard, contextual and finite-minimax results reuse the existing checked computations; they were not all rerun for this edition. No new formal verification or human peer review is claimed.
 
-The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25259032) contains the complete certificate material and its own README. The source repository exposes the same member bytes under proof-material/. The archive checksum file covers the inherited proof-material tree; the marked-port computation is distributed separately.
+The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25259032) contains the complete certificate material and its own README. The source repository exposes the same member bytes under proof-material/. The archive checksum file covers the full proof-material tree.
 
 ## Citation and rights
 
-See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). This version extends the [previous edition](https://doi.org/10.5281/zenodo.25152203) with marked-port results. The [first edition](https://doi.org/10.5281/zenodo.25116634) remains available.
+See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. No new computation or formal acceptance is claimed.
 
 The article and original scientific material are CC BY 4.0; original supporting code is Apache-2.0, to the extent rights are held. See [LICENSING.md](LICENSING.md) and the full license texts in the proof archive.
 
@@ -159,5 +165,3 @@ Copyright © 2026 by Timur Bakhodirkhodzhaev. The copyright notice applies only 
 ## Marked ports and upper bounds at every level
 
 Extra singleton masks at diagonals describe projections of exterior selectors onto a level-two block. They leave the ordinary contextual value at `2p−2` forced moves; a nonempty marked set gives total start values `2p−1` and `2p`. For `n≥3`, put `B=p^(n−2)` and `U=(2p−δ)B`, where `δ=1/2` for `p=3,4` and `δ=2^(1−p)` otherwise. The total-game upper bounds are `2 floor(U/2)+1` and `2 ceil(U/2)` for the two starts. The additive mean argument, exact parity conventions, and proof are in the PDF; the finite cases can be replayed with the marked-port checker. Existing narrower intervals are unchanged.
-
-[Theorem 13 and proof, beginning on page 25](https://github.com/TimurAutomation/sierpinski-domination-games/releases/download/v2.0.0/Article.en.pdf#page=25) · [Finite proof and checker](proof-material/marked/).
