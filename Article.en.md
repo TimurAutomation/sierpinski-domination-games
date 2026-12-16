@@ -116,6 +116,12 @@ An ordinary marked level-two block is equivalent to 2p-2 forced moves in every d
 
 [Worked example in the article](Article.en.pdf#page=28).
 
+#### Corollary 14: Testing one exact dyadic threshold
+
+For a fixed-mask covering game, whether its mean is at most a given dyadic value can be decided by Boolean tests on its legal children and, once per coarsening step, a lower threshold on the original state. The proof uses the coarsest-grid rule and works for signed dyadic probes. It does not change any stated connected Sierpinski-game bounds.
+
+[Corollary 14 and proof in the article](Article.en.pdf#page=29).
+
 ## Shared finite results and proof material
 
 Additional finite results in the manuscript: at $p=3,n=3$, $(g_D,g_S,t_D,t_S)=(12,11,15,15)$; at $p=4,n=3$, $(g_D,g_S)=(24,23)$. Both ternary ordinary values at level four lie in $[33,34]$, and both total values lie in $[43,45]$. At higher levels the manuscript establishes $g_D,g_S\le 4B-2$ for $p=3,n\ge5$ and $t_D,t_S\le46\cdot3^{n-4}$ for $p=3,n\ge5$. These intervals are not exact values.

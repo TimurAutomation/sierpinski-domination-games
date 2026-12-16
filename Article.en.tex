@@ -551,6 +551,43 @@ For the coarsest interior point neither adjacent coarser-grid point lies inside,
 Return to a marked total block. Its odd D value gives \(m<2p\); the rank bound gives \(m\le2p-2^{1-p}\) since each open mask contains at most \(p\) receivers. Literal finite evaluation for \(p=3,4\) gives \(m=2p-1/2\) for every nonempty marked set. The included checker reconstructs the masks and evaluates both real-start recurrences and the coarsest-grid rule; simultaneous permutation of the two coordinates reduces the marked sets to their cardinality. A prefix block in \(S_p^n\) has at least one exterior edge: the quotient by prefixes of length \(n-2\) is connected and has more than one vertex. Every cross-edge endpoint in the block is a local diagonal, and restriction of an exterior mask is a singleton. Splitting each original gain into its receiver-block pieces is an upper comparison: D can lift a planned piece to its original selector, while S's original move can be simulated by any one newly covered projected piece, maintaining containment of holes. By additivity the split mean is at most \(U\). The exact parity tests at \(w=0\) yield the stated bounds. For example, \(p=6,n=5\) gives the upper pair \(2585,2586\) in place of the universal upper \(2591\). This is an upper bound, not an evaluation of the connected game.
 
 
+
+\begin{corollary}[Exact dyadic threshold test]\label{cor:dyadic-test}
+Let \(r\ge1\) bound the gain size and set \(\varepsilon=2^{1-r}\).
+For \(q\in\varepsilon\mathbb Z\), set \(C(X,q)=[m(X)\le q]\).
+If \(X\) is empty, the answer is \(q\ge0\). For nonempty \(X\), let
+\(Y\) range over its legal children. At even \(q\),
+\(C(X,q)\) holds exactly when every \(Y\) satisfies \(C(Y,q-\varepsilon)\).
+Otherwise, let \(\delta\) be the reduced dyadic mesh of \(q\) (thus
+\(\delta=1\) at odd integers). Then \(C(X,q)\) holds exactly when
+\(C(X,q-\delta)\) holds or both of the following hold:
+every \(Y\) satisfies \(C(Y,q-\varepsilon)\), and some \(Y\)
+satisfies \(C(Y,q+\delta-2)\).
+\end{corollary}
+
+\begin{proof}
+Write \(b=\max_Y m(Y)\) and \(c=2+\min_Y m(Y)\).
+The coarsest-grid rule places \(m(X)\) in \((b,c)\), with \(c-b\le2\).
+Every child mean lies on the \(\varepsilon\)-grid, so the universal
+child condition is \(b<q\). At even \(q\) this condition is necessary.
+If it holds and \(c\le q\), every interior point is below \(q\);
+if \(c>q\), then \(q\) is the only even interior point.
+For noneven \(q\), assume \(m(X)>q-\delta\). If \(m(X)\le q\),
+then \(b<q\), and \(c>q+\delta\) is impossible: the coarser-grid
+point \(q+\delta\) would be interior, while \((q-\delta,q]\) contains
+no point of that coarser grid. Conversely, if \(b<q\) and
+\(c\le q+\delta\), either \(c\le q\) or \(q\) is interior and no point
+of its grid or any coarser grid lies above \(q\) inside the interval.
+In either case \(m(X)\le q\). Finally \(c\le q+\delta\) is precisely
+the stated existential child condition.
+\end{proof}
+
+The same-state call moves to a coarser grid, and each child call reduces
+the number of remaining receivers. Thus a threshold may be tested
+without constructing the full response profile. This does not change
+the connected-game bounds above.
+
+
 \section{Scope and reproducibility}
 
 The lower bounds in Theorems~\ref{thm:base}, \ref{thm:ordinary} and~\ref{thm:total} strictly improve the corresponding cited lower bounds on their stated domains. The preceding sections give further finite and infinite subfamilies; no interval of positive width is asserted to be an exact value.
@@ -560,6 +597,7 @@ Exact values at level three for \(p\ge5\) and beyond the stated cases remain ope
 The accompanying software repository is cited in \cite{software}.
 
 This work was carried out with substantial assistance from GPT-6.2.
+\newpage
 \begin{thebibliography}{9}
 \bibitem{baseline} Dravec, Johnston and Klavzar, \emph{Domination game and total domination game played on Sierpinski graphs}, Bull. Aust. Math. Soc., 2026, \href{https://doi.org/10.1017/S0004972726102159}{\underline{DOI}}, \href{https://arxiv.org/abs/2608.21225}{\underline{arXiv}}.
 \bibitem{ordinarygame} B. Bre\v{s}ar, S. Klav\v{z}ar and D. F. Rall, \emph{Domination game and an imagination strategy}, SIAM J. Discrete Math. 24 (2010), 979--991. \href{https://doi.org/10.1137/100786800}{\underline{DOI}}.
