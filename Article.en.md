@@ -108,15 +108,17 @@ For $p=4,n\ge4$, $t_D,t_S\le30C$, where $C=4^{n-3}$. For $p=4,n=3$ both total va
 
 [Theorem 11 in the article](Article.en.pdf#page=20).
 
-## Shared finite results and proof material
-
-Additional finite results in the manuscript: at $p=3,n=3$, $(g_D,g_S,t_D,t_S)=(12,11,15,15)$; at $p=4,n=3$, $(g_D,g_S)=(24,23)$. Both ternary ordinary values at level four lie in $[33,34]$, and both total values lie in $[43,45]$. At higher levels the manuscript establishes $g_D,g_S\le 4B-2$ for $p=3,n\ge5$ and $t_D,t_S\le46\cdot3^{n-4}$ for $p=3,n\ge5$. These intervals are not exact values.
-
 #### Theorem 13: Marked ports and improved total-game upper bounds
 
 An ordinary marked level-two block is equivalent to 2p-2 forced moves in every disjoint covering-game context. A total level-two block with at least one mark has start values 2p-1 and 2p. For levels n at least three, let U=(2p-delta)p^(n-2), with delta=1/2 for p=3,4 and delta=2^(1-p) for p at least five. The total-game values are at most 2 floor(U/2)+1 for a Dominator start and 2 ceil(U/2) for a Staller start. Take the smaller of these and the prior bounds where applicable.
 
 [Theorem 13 in the article](Article.en.pdf#page=25).
+
+[Worked example in the article](Article.en.pdf#page=28).
+
+## Shared finite results and proof material
+
+Additional finite results in the manuscript: at $p=3,n=3$, $(g_D,g_S,t_D,t_S)=(12,11,15,15)$; at $p=4,n=3$, $(g_D,g_S)=(24,23)$. Both ternary ordinary values at level four lie in $[33,34]$, and both total values lie in $[43,45]$. At higher levels the manuscript establishes $g_D,g_S\le 4B-2$ for $p=3,n\ge5$ and $t_D,t_S\le46\cdot3^{n-4}$ for $p=3,n\ge5$. These intervals are not exact values.
 
 The full proofs, supporting lemmas and detailed scope are in [Article.en.pdf](Article.en.pdf). The all-parameter classification remains open beyond the stated results.
 
@@ -146,6 +148,8 @@ This work was carried out with substantial assistance from GPT-6.2.
 
 ## Reproduction and tests
 
+The added marked-port proof and exact-case checker are packaged separately in Marked-Port-Proof.zip.
+
 See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for executable commands and the distinction between checks performed and larger computations.
 
 Run the three Python scripts in proof-material/pivot/ from any directory. Other exact finite computations and certificate replays are described in proof-material/README.md. Python 3.10+ and stable Rust (edition 2021) are used; large guard replays can be resource intensive.
@@ -156,12 +160,8 @@ The companion [Proof-Material.zip](https://doi.org/10.5281/zenodo.25259032) cont
 
 ## Citation and rights
 
-See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. No new computation or formal acceptance is claimed.
+See [CITATION.cff](CITATION.cff) and [citation.bib](citation.bib). The revised article supersedes the [first edition](https://doi.org/10.5281/zenodo.25116634). The manuscript is organized around ordinary and total domination games. The seven principal results and five supporting lemmas retain their scientific scope; proof dependencies and bibliography are clearer, with seven references instead of one. The marked-port finite cases are reproduced by the separate checker. No new formal acceptance is claimed.
 
 The article and original scientific material are CC BY 4.0; original supporting code is Apache-2.0, to the extent rights are held. See [LICENSING.md](LICENSING.md) and the full license texts in the proof archive.
 
 Copyright © 2026 by Timur Bakhodirkhodzhaev. The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.
-
-## Marked ports and upper bounds at every level
-
-Extra singleton masks at diagonals describe projections of exterior selectors onto a level-two block. They leave the ordinary contextual value at `2p−2` forced moves; a nonempty marked set gives total start values `2p−1` and `2p`. For `n≥3`, put `B=p^(n−2)` and `U=(2p−δ)B`, where `δ=1/2` for `p=3,4` and `δ=2^(1−p)` otherwise. The total-game upper bounds are `2 floor(U/2)+1` and `2 ceil(U/2)` for the two starts. The additive mean argument, exact parity conventions, and proof are in the PDF; the finite cases can be replayed with the marked-port checker. Existing narrower intervals are unchanged.
